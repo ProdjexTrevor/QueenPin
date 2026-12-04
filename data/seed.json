@@ -1,0 +1,2151 @@
+{
+  "weights": [
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    155,
+    170,
+    190,
+    235
+  ],
+  "schools": [
+    {
+      "slug": "ste-genevieve",
+      "name": "Ste. Genevieve",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "blair-oaks",
+      "name": "Blair Oaks",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "kearney",
+      "name": "Kearney",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "festus",
+      "name": "Festus",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "brookfield",
+      "name": "Brookfield",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "lone-jack",
+      "name": "Lone Jack",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "marshfield",
+      "name": "Marshfield",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "ft-zumwalt-south",
+      "name": "Ft. Zumwalt South",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "fulton",
+      "name": "Fulton",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "principia",
+      "name": "Principia",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "odessa",
+      "name": "Odessa",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "carl-junction",
+      "name": "Carl Junction",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "harrisonville",
+      "name": "Harrisonville",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "polo",
+      "name": "Polo",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "southern-boone",
+      "name": "Southern Boone",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "moberly",
+      "name": "Moberly",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "lafayette-county",
+      "name": "Lafayette County",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "adrian",
+      "name": "Adrian",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "st-charles-west",
+      "name": "St. Charles West",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "kirksville",
+      "name": "Kirksville",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "gallatin",
+      "name": "Gallatin",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "rockwood-summit",
+      "name": "Rockwood Summit",
+      "class": 1,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "liberty",
+      "name": "Liberty",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "francis-howell-central",
+      "name": "Francis Howell Central",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "troy-buchanan",
+      "name": "Troy Buchanan",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "jackson",
+      "name": "Jackson",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "blue-springs-south",
+      "name": "Blue Springs South",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "republic",
+      "name": "Republic",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "branson",
+      "name": "Branson",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "belton",
+      "name": "Belton",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "north-kansas-city",
+      "name": "North Kansas City",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "northwest",
+      "name": "Northwest",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "willard",
+      "name": "Willard",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "nixa",
+      "name": "Nixa",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "fort-osage",
+      "name": "Fort Osage",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "waynesville",
+      "name": "Waynesville",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "carthage",
+      "name": "Carthage",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "staley",
+      "name": "Staley",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "eureka",
+      "name": "Eureka",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "timberland",
+      "name": "Timberland",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "oak-park",
+      "name": "Oak Park",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "lebanon",
+      "name": "Lebanon",
+      "class": 2,
+      "class_season": "2025-26",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "mid-buchanan",
+      "name": "Mid-Buchanan",
+      "class": 1,
+      "class_season": "2024-25",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "oak-grove",
+      "name": "Oak Grove",
+      "class": 1,
+      "class_season": "2023-24",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "cassville",
+      "name": "Cassville",
+      "class": 1,
+      "class_season": "2022-23",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "cameron",
+      "name": "Cameron",
+      "class": 1,
+      "class_season": "2022-23",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "marquette",
+      "name": "Marquette",
+      "class": 2,
+      "class_season": "2022-23",
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "lafayette-wildwood",
+      "name": "Lafayette (Wildwood)",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "park-hill",
+      "name": "Park Hill",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "washington",
+      "name": "Washington",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "holt",
+      "name": "Holt",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "st-charles",
+      "name": "St. Charles",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "plattsburg",
+      "name": "Plattsburg",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    },
+    {
+      "slug": "mccluer-north",
+      "name": "McCluer North",
+      "class": null,
+      "class_season": null,
+      "city": null,
+      "district": null,
+      "website": null
+    }
+  ],
+  "wrestlers": [
+    {
+      "slug": "lexi-wolk",
+      "name": "Lexi Wolk",
+      "school_slug": "ste-genevieve",
+      "grad_year": null
+    },
+    {
+      "slug": "macie-kempker",
+      "name": "Macie Kempker",
+      "school_slug": "blair-oaks",
+      "grad_year": null
+    },
+    {
+      "slug": "zolah-williams",
+      "name": "Zolah Williams",
+      "school_slug": "kearney",
+      "grad_year": null
+    },
+    {
+      "slug": "addison-cupp",
+      "name": "Addison Cupp",
+      "school_slug": "festus",
+      "grad_year": null
+    },
+    {
+      "slug": "jayden-keller",
+      "name": "Jayden Keller",
+      "school_slug": "brookfield",
+      "grad_year": null
+    },
+    {
+      "slug": "myla-woolridge",
+      "name": "Myla Woolridge",
+      "school_slug": "kearney",
+      "grad_year": null
+    },
+    {
+      "slug": "lillian-mccleary",
+      "name": "Lillian McCleary",
+      "school_slug": "lone-jack",
+      "grad_year": null
+    },
+    {
+      "slug": "carlynn-mynatt",
+      "name": "Carlynn Mynatt",
+      "school_slug": "marshfield",
+      "grad_year": null
+    },
+    {
+      "slug": "jena-gumahin",
+      "name": "Jena Gumahin",
+      "school_slug": "ft-zumwalt-south",
+      "grad_year": null
+    },
+    {
+      "slug": "hadlye-sackrey",
+      "name": "Hadlye Sackrey",
+      "school_slug": "brookfield",
+      "grad_year": null
+    },
+    {
+      "slug": "mackinzie-brewer",
+      "name": "MacKinzie Brewer",
+      "school_slug": "fulton",
+      "grad_year": null
+    },
+    {
+      "slug": "alana-henry",
+      "name": "Alana Henry",
+      "school_slug": "principia",
+      "grad_year": null
+    },
+    {
+      "slug": "emily-bischoff",
+      "name": "Emily Bischoff",
+      "school_slug": "odessa",
+      "grad_year": null
+    },
+    {
+      "slug": "isabella-montez",
+      "name": "Isabella Montez",
+      "school_slug": "carl-junction",
+      "grad_year": null
+    },
+    {
+      "slug": "rylie-ingrassia",
+      "name": "Rylie Ingrassia",
+      "school_slug": "harrisonville",
+      "grad_year": null
+    },
+    {
+      "slug": "dani-gullet",
+      "name": "Dani Gullet",
+      "school_slug": "festus",
+      "grad_year": null
+    },
+    {
+      "slug": "keely-fallert",
+      "name": "Keely Fallert",
+      "school_slug": "ste-genevieve",
+      "grad_year": null
+    },
+    {
+      "slug": "allexa-storts",
+      "name": "Allexa Storts",
+      "school_slug": "polo",
+      "grad_year": null
+    },
+    {
+      "slug": "zafaran-satterfield",
+      "name": "Zafaran Satterfield",
+      "school_slug": "southern-boone",
+      "grad_year": null
+    },
+    {
+      "slug": "breanne-gibbs",
+      "name": "Breanne Gibbs",
+      "school_slug": "moberly",
+      "grad_year": null
+    },
+    {
+      "slug": "lorelei-weaver",
+      "name": "Lorelei Weaver",
+      "school_slug": "lafayette-county",
+      "grad_year": null
+    },
+    {
+      "slug": "addie-davis",
+      "name": "Addie Davis",
+      "school_slug": "adrian",
+      "grad_year": null
+    },
+    {
+      "slug": "lexington-johnson",
+      "name": "Lexington Johnson",
+      "school_slug": "st-charles-west",
+      "grad_year": null
+    },
+    {
+      "slug": "anna-fischer",
+      "name": "Anna Fischer",
+      "school_slug": "ste-genevieve",
+      "grad_year": null
+    },
+    {
+      "slug": "carli-vargas",
+      "name": "Carli Vargas",
+      "school_slug": "kearney",
+      "grad_year": null
+    },
+    {
+      "slug": "brooklyenn-rader-johnson",
+      "name": "Brooklyenn Rader-Johnson",
+      "school_slug": "kirksville",
+      "grad_year": null
+    },
+    {
+      "slug": "miah-parker",
+      "name": "Miah Parker",
+      "school_slug": "gallatin",
+      "grad_year": null
+    },
+    {
+      "slug": "kamauri-fowler",
+      "name": "Kamauri Fowler",
+      "school_slug": "rockwood-summit",
+      "grad_year": null
+    },
+    {
+      "slug": "lilly-breeden",
+      "name": "Lilly Breeden",
+      "school_slug": "liberty",
+      "grad_year": null
+    },
+    {
+      "slug": "addison-holtgrewe",
+      "name": "Addison Holtgrewe",
+      "school_slug": "francis-howell-central",
+      "grad_year": null
+    },
+    {
+      "slug": "sandy-breeden",
+      "name": "Sandy Breeden",
+      "school_slug": "liberty",
+      "grad_year": null
+    },
+    {
+      "slug": "addilyn-amos",
+      "name": "Addilyn Amos",
+      "school_slug": "troy-buchanan",
+      "grad_year": null
+    },
+    {
+      "slug": "kayleigh-milam",
+      "name": "Kayleigh Milam",
+      "school_slug": "jackson",
+      "grad_year": null
+    },
+    {
+      "slug": "killian-evans",
+      "name": "Killian Evans",
+      "school_slug": "blue-springs-south",
+      "grad_year": null
+    },
+    {
+      "slug": "mabel-rogers",
+      "name": "Mabel Rogers",
+      "school_slug": "republic",
+      "grad_year": null
+    },
+    {
+      "slug": "alyssa-salemie",
+      "name": "Alyssa Salemie",
+      "school_slug": "branson",
+      "grad_year": null
+    },
+    {
+      "slug": "sydney-stifter",
+      "name": "Sydney Stifter",
+      "school_slug": "belton",
+      "grad_year": null
+    },
+    {
+      "slug": "millie-waterman",
+      "name": "Millie Waterman",
+      "school_slug": "republic",
+      "grad_year": null
+    },
+    {
+      "slug": "temperance-lowe",
+      "name": "Temperance Lowe",
+      "school_slug": "north-kansas-city",
+      "grad_year": null
+    },
+    {
+      "slug": "amelia-robison",
+      "name": "Amelia Robison",
+      "school_slug": "northwest",
+      "grad_year": null
+    },
+    {
+      "slug": "scout-puryear",
+      "name": "Scout Puryear",
+      "school_slug": "willard",
+      "grad_year": null
+    },
+    {
+      "slug": "addison-harkins",
+      "name": "Addison Harkins",
+      "school_slug": "nixa",
+      "grad_year": null
+    },
+    {
+      "slug": "jauzlyean-gray",
+      "name": "Jauzlyean Gray",
+      "school_slug": "fort-osage",
+      "grad_year": null
+    },
+    {
+      "slug": "addison-brown",
+      "name": "Addison Brown",
+      "school_slug": "waynesville",
+      "grad_year": null
+    },
+    {
+      "slug": "kaylee-james",
+      "name": "Kaylee James",
+      "school_slug": "carthage",
+      "grad_year": null
+    },
+    {
+      "slug": "jaziya-miles",
+      "name": "Ja'Ziya Miles",
+      "school_slug": "staley",
+      "grad_year": null
+    },
+    {
+      "slug": "mira-richardson",
+      "name": "Mira Richardson",
+      "school_slug": "eureka",
+      "grad_year": null
+    },
+    {
+      "slug": "kamryn-bourbon",
+      "name": "Kamryn Bourbon",
+      "school_slug": "nixa",
+      "grad_year": null
+    },
+    {
+      "slug": "natalie-edmisson",
+      "name": "Natalie Edmisson",
+      "school_slug": "nixa",
+      "grad_year": null
+    },
+    {
+      "slug": "halen-phillips",
+      "name": "Halen Phillips",
+      "school_slug": "francis-howell-central",
+      "grad_year": null
+    },
+    {
+      "slug": "emily-brixey",
+      "name": "Emily Brixey",
+      "school_slug": "willard",
+      "grad_year": null
+    },
+    {
+      "slug": "chandni-banks",
+      "name": "Chandni Banks",
+      "school_slug": "timberland",
+      "grad_year": null
+    },
+    {
+      "slug": "kendall-angelo",
+      "name": "Kendall Angelo",
+      "school_slug": "oak-park",
+      "grad_year": null
+    },
+    {
+      "slug": "alayna-leslie",
+      "name": "Alayna Leslie",
+      "school_slug": "staley",
+      "grad_year": null
+    },
+    {
+      "slug": "alexis-stinson",
+      "name": "Alexis Stinson",
+      "school_slug": "liberty",
+      "grad_year": null
+    },
+    {
+      "slug": "sophiea-quinn",
+      "name": "Sophiea Quinn",
+      "school_slug": "lebanon",
+      "grad_year": null
+    }
+  ],
+  "events": [
+    {
+      "slug": "2026-mshsaa-girls-state-class-1",
+      "name": "2026 MSHSAA Girls State Championships, Class 1",
+      "season": "2025-26",
+      "level": "state",
+      "class": 1,
+      "start_date": "2026-02-25",
+      "end_date": "2026-02-26",
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/PostseasonResult.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2026-mshsaa-girls-state-class-2",
+      "name": "2026 MSHSAA Girls State Championships, Class 2",
+      "season": "2025-26",
+      "level": "state",
+      "class": 2,
+      "start_date": "2026-02-27",
+      "end_date": "2026-02-28",
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/PostseasonResult.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2025-mshsaa-girls-state-class-1",
+      "name": "2025 MSHSAA Girls State Championships, Class 1",
+      "season": "2024-25",
+      "level": "state",
+      "class": 1,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2025-mshsaa-girls-state-class-2",
+      "name": "2025 MSHSAA Girls State Championships, Class 2",
+      "season": "2024-25",
+      "level": "state",
+      "class": 2,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2024-mshsaa-girls-state-class-1",
+      "name": "2024 MSHSAA Girls State Championships, Class 1",
+      "season": "2023-24",
+      "level": "state",
+      "class": 1,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2024-mshsaa-girls-state-class-2",
+      "name": "2024 MSHSAA Girls State Championships, Class 2",
+      "season": "2023-24",
+      "level": "state",
+      "class": 2,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2023-mshsaa-girls-state-class-1",
+      "name": "2023 MSHSAA Girls State Championships, Class 1",
+      "season": "2022-23",
+      "level": "state",
+      "class": 1,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2023-mshsaa-girls-state-class-2",
+      "name": "2023 MSHSAA Girls State Championships, Class 2",
+      "season": "2022-23",
+      "level": "state",
+      "class": 2,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2022-mshsaa-girls-state",
+      "name": "2022 MSHSAA Girls State Championships",
+      "season": "2021-22",
+      "level": "state",
+      "class": null,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2021-mshsaa-girls-state",
+      "name": "2021 MSHSAA Girls State Championships",
+      "season": "2020-21",
+      "level": "state",
+      "class": null,
+      "start_date": null,
+      "end_date": null,
+      "location": "Cable Dahmer Arena, Independence",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2020-mshsaa-girls-state",
+      "name": "2020 MSHSAA Girls State Championships",
+      "season": "2019-20",
+      "level": "state",
+      "class": null,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2019-mshsaa-girls-state",
+      "name": "2019 MSHSAA Girls State Championships",
+      "season": "2018-19",
+      "level": "state",
+      "class": null,
+      "start_date": null,
+      "end_date": null,
+      "location": "Mizzou Arena, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Activities/StateChampionships.aspx?alg=79",
+      "status": "final"
+    },
+    {
+      "slug": "2027-mshsaa-girls-state",
+      "name": "2027 MSHSAA Girls State Championships",
+      "season": "2026-27",
+      "level": "state",
+      "class": null,
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-20",
+      "location": "Hearnes Center, Columbia",
+      "source_name": "MSHSAA",
+      "source_url": "https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx",
+      "status": "upcoming"
+    }
+  ],
+  "results": [
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 100,
+      "place": 1,
+      "wrestler_slug": "lexi-wolk",
+      "school_slug": "ste-genevieve",
+      "record": "46-2",
+      "opponent_name": "Macie Kempker",
+      "opponent_school": "Blair Oaks",
+      "opponent_record": "47-4",
+      "result_type": "Major decision",
+      "score": "15-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 100,
+      "place": 2,
+      "wrestler_slug": "macie-kempker",
+      "school_slug": "blair-oaks",
+      "record": "47-4",
+      "opponent_name": "Lexi Wolk",
+      "opponent_school": "Ste. Genevieve",
+      "opponent_record": "46-2",
+      "result_type": "Major decision",
+      "score": "15-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 105,
+      "place": 1,
+      "wrestler_slug": "zolah-williams",
+      "school_slug": "kearney",
+      "record": "43-2",
+      "opponent_name": "Addison Cupp",
+      "opponent_school": "Festus",
+      "opponent_record": "37-5",
+      "result_type": "Major decision",
+      "score": "9-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 105,
+      "place": 2,
+      "wrestler_slug": "addison-cupp",
+      "school_slug": "festus",
+      "record": "37-5",
+      "opponent_name": "Zolah Williams",
+      "opponent_school": "Kearney",
+      "opponent_record": "43-2",
+      "result_type": "Major decision",
+      "score": "9-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 110,
+      "place": 1,
+      "wrestler_slug": "jayden-keller",
+      "school_slug": "brookfield",
+      "record": "59-0",
+      "opponent_name": "Myla Woolridge",
+      "opponent_school": "Kearney",
+      "opponent_record": "29-8",
+      "result_type": "Major decision",
+      "score": "10-1"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 110,
+      "place": 2,
+      "wrestler_slug": "myla-woolridge",
+      "school_slug": "kearney",
+      "record": "29-8",
+      "opponent_name": "Jayden Keller",
+      "opponent_school": "Brookfield",
+      "opponent_record": "59-0",
+      "result_type": "Major decision",
+      "score": "10-1"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 115,
+      "place": 1,
+      "wrestler_slug": "lillian-mccleary",
+      "school_slug": "lone-jack",
+      "record": "50-1",
+      "opponent_name": "Carlynn Mynatt",
+      "opponent_school": "Marshfield",
+      "opponent_record": "43-7",
+      "result_type": "Fall",
+      "score": "3:58"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 115,
+      "place": 2,
+      "wrestler_slug": "carlynn-mynatt",
+      "school_slug": "marshfield",
+      "record": "43-7",
+      "opponent_name": "Lillian McCleary",
+      "opponent_school": "Lone Jack",
+      "opponent_record": "50-1",
+      "result_type": "Fall",
+      "score": "3:58"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 120,
+      "place": 1,
+      "wrestler_slug": "jena-gumahin",
+      "school_slug": "ft-zumwalt-south",
+      "record": "50-1",
+      "opponent_name": "Hadlye Sackrey",
+      "opponent_school": "Brookfield",
+      "opponent_record": "49-6",
+      "result_type": "Fall",
+      "score": "1:31"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 120,
+      "place": 2,
+      "wrestler_slug": "hadlye-sackrey",
+      "school_slug": "brookfield",
+      "record": "49-6",
+      "opponent_name": "Jena Gumahin",
+      "opponent_school": "Ft. Zumwalt South",
+      "opponent_record": "50-1",
+      "result_type": "Fall",
+      "score": "1:31"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 125,
+      "place": 1,
+      "wrestler_slug": "mackinzie-brewer",
+      "school_slug": "fulton",
+      "record": "35-1",
+      "opponent_name": "Alana Henry",
+      "opponent_school": "Principia",
+      "opponent_record": "44-7",
+      "result_type": "Fall",
+      "score": "1:17"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 125,
+      "place": 2,
+      "wrestler_slug": "alana-henry",
+      "school_slug": "principia",
+      "record": "44-7",
+      "opponent_name": "MacKinzie Brewer",
+      "opponent_school": "Fulton",
+      "opponent_record": "35-1",
+      "result_type": "Fall",
+      "score": "1:17"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 130,
+      "place": 1,
+      "wrestler_slug": "emily-bischoff",
+      "school_slug": "odessa",
+      "record": "36-2",
+      "opponent_name": "Isabella Montez",
+      "opponent_school": "Carl Junction",
+      "opponent_record": "40-7",
+      "result_type": "Fall",
+      "score": "0:17"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 130,
+      "place": 2,
+      "wrestler_slug": "isabella-montez",
+      "school_slug": "carl-junction",
+      "record": "40-7",
+      "opponent_name": "Emily Bischoff",
+      "opponent_school": "Odessa",
+      "opponent_record": "36-2",
+      "result_type": "Fall",
+      "score": "0:17"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 135,
+      "place": 1,
+      "wrestler_slug": "rylie-ingrassia",
+      "school_slug": "harrisonville",
+      "record": "39-2",
+      "opponent_name": "Dani Gullet",
+      "opponent_school": "Festus",
+      "opponent_record": "39-6",
+      "result_type": "Decision",
+      "score": "7-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 135,
+      "place": 2,
+      "wrestler_slug": "dani-gullet",
+      "school_slug": "festus",
+      "record": "39-6",
+      "opponent_name": "Rylie Ingrassia",
+      "opponent_school": "Harrisonville",
+      "opponent_record": "39-2",
+      "result_type": "Decision",
+      "score": "7-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 140,
+      "place": 1,
+      "wrestler_slug": "keely-fallert",
+      "school_slug": "ste-genevieve",
+      "record": "47-1",
+      "opponent_name": "Allexa Storts",
+      "opponent_school": "Polo",
+      "opponent_record": "49-1",
+      "result_type": "Fall",
+      "score": "2:49"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 140,
+      "place": 2,
+      "wrestler_slug": "allexa-storts",
+      "school_slug": "polo",
+      "record": "49-1",
+      "opponent_name": "Keely Fallert",
+      "opponent_school": "Ste. Genevieve",
+      "opponent_record": "47-1",
+      "result_type": "Fall",
+      "score": "2:49"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 145,
+      "place": 1,
+      "wrestler_slug": "zafaran-satterfield",
+      "school_slug": "southern-boone",
+      "record": "40-6",
+      "opponent_name": "Breanne Gibbs",
+      "opponent_school": "Moberly",
+      "opponent_record": "49-1",
+      "result_type": "Fall",
+      "score": "2:26"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 145,
+      "place": 2,
+      "wrestler_slug": "breanne-gibbs",
+      "school_slug": "moberly",
+      "record": "49-1",
+      "opponent_name": "Zafaran Satterfield",
+      "opponent_school": "Southern Boone",
+      "opponent_record": "40-6",
+      "result_type": "Fall",
+      "score": "2:26"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 155,
+      "place": 1,
+      "wrestler_slug": "lorelei-weaver",
+      "school_slug": "lafayette-county",
+      "record": "44-2",
+      "opponent_name": "Addie Davis",
+      "opponent_school": "Adrian",
+      "opponent_record": "35-6",
+      "result_type": "Major decision",
+      "score": "14-6"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 155,
+      "place": 2,
+      "wrestler_slug": "addie-davis",
+      "school_slug": "adrian",
+      "record": "35-6",
+      "opponent_name": "Lorelei Weaver",
+      "opponent_school": "Lafayette County",
+      "opponent_record": "44-2",
+      "result_type": "Major decision",
+      "score": "14-6"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 170,
+      "place": 1,
+      "wrestler_slug": "lexington-johnson",
+      "school_slug": "st-charles-west",
+      "record": "58-2",
+      "opponent_name": "Anna Fischer",
+      "opponent_school": "Ste. Genevieve",
+      "opponent_record": "40-3",
+      "result_type": "Major decision",
+      "score": "12-2"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 170,
+      "place": 2,
+      "wrestler_slug": "anna-fischer",
+      "school_slug": "ste-genevieve",
+      "record": "40-3",
+      "opponent_name": "Lexington Johnson",
+      "opponent_school": "St. Charles West",
+      "opponent_record": "58-2",
+      "result_type": "Major decision",
+      "score": "12-2"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 190,
+      "place": 1,
+      "wrestler_slug": "carli-vargas",
+      "school_slug": "kearney",
+      "record": "37-2",
+      "opponent_name": "Brooklyenn Rader-Johnson",
+      "opponent_school": "Kirksville",
+      "opponent_record": "40-6",
+      "result_type": "Fall",
+      "score": "4:16"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 190,
+      "place": 2,
+      "wrestler_slug": "brooklyenn-rader-johnson",
+      "school_slug": "kirksville",
+      "record": "40-6",
+      "opponent_name": "Carli Vargas",
+      "opponent_school": "Kearney",
+      "opponent_record": "37-2",
+      "result_type": "Fall",
+      "score": "4:16"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 235,
+      "place": 1,
+      "wrestler_slug": "miah-parker",
+      "school_slug": "gallatin",
+      "record": "38-2",
+      "opponent_name": "Kamauri Fowler",
+      "opponent_school": "Rockwood Summit",
+      "opponent_record": "41-1",
+      "result_type": "Decision",
+      "score": "4-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "weight": 235,
+      "place": 2,
+      "wrestler_slug": "kamauri-fowler",
+      "school_slug": "rockwood-summit",
+      "record": "41-1",
+      "opponent_name": "Miah Parker",
+      "opponent_school": "Gallatin",
+      "opponent_record": "38-2",
+      "result_type": "Decision",
+      "score": "4-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 100,
+      "place": 1,
+      "wrestler_slug": "lilly-breeden",
+      "school_slug": "liberty",
+      "record": "47-1",
+      "opponent_name": "Addison Holtgrewe",
+      "opponent_school": "Francis Howell Central",
+      "opponent_record": "33-12",
+      "result_type": "Fall",
+      "score": "2:35"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 100,
+      "place": 2,
+      "wrestler_slug": "addison-holtgrewe",
+      "school_slug": "francis-howell-central",
+      "record": "33-12",
+      "opponent_name": "Lilly Breeden",
+      "opponent_school": "Liberty",
+      "opponent_record": "47-1",
+      "result_type": "Fall",
+      "score": "2:35"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 105,
+      "place": 1,
+      "wrestler_slug": "sandy-breeden",
+      "school_slug": "liberty",
+      "record": "23-2",
+      "opponent_name": "Addilyn Amos",
+      "opponent_school": "Troy Buchanan",
+      "opponent_record": "41-8",
+      "result_type": "Decision",
+      "score": "16-9"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 105,
+      "place": 2,
+      "wrestler_slug": "addilyn-amos",
+      "school_slug": "troy-buchanan",
+      "record": "41-8",
+      "opponent_name": "Sandy Breeden",
+      "opponent_school": "Liberty",
+      "opponent_record": "23-2",
+      "result_type": "Decision",
+      "score": "16-9"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 110,
+      "place": 1,
+      "wrestler_slug": "kayleigh-milam",
+      "school_slug": "jackson",
+      "record": "46-3",
+      "opponent_name": "Killian Evans",
+      "opponent_school": "Blue Springs South",
+      "opponent_record": "41-5",
+      "result_type": "Major decision",
+      "score": "11-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 110,
+      "place": 2,
+      "wrestler_slug": "killian-evans",
+      "school_slug": "blue-springs-south",
+      "record": "41-5",
+      "opponent_name": "Kayleigh Milam",
+      "opponent_school": "Jackson",
+      "opponent_record": "46-3",
+      "result_type": "Major decision",
+      "score": "11-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 115,
+      "place": 1,
+      "wrestler_slug": "mabel-rogers",
+      "school_slug": "republic",
+      "record": "42-0",
+      "opponent_name": "Alyssa Salemie",
+      "opponent_school": "Branson",
+      "opponent_record": "32-4",
+      "result_type": "Tech fall",
+      "score": "16-0 (3:31)"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 115,
+      "place": 2,
+      "wrestler_slug": "alyssa-salemie",
+      "school_slug": "branson",
+      "record": "32-4",
+      "opponent_name": "Mabel Rogers",
+      "opponent_school": "Republic",
+      "opponent_record": "42-0",
+      "result_type": "Tech fall",
+      "score": "16-0 (3:31)"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 120,
+      "place": 1,
+      "wrestler_slug": "sydney-stifter",
+      "school_slug": "belton",
+      "record": "62-1",
+      "opponent_name": "Millie Waterman",
+      "opponent_school": "Republic",
+      "opponent_record": "44-6",
+      "result_type": "Fall",
+      "score": "0:45"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 120,
+      "place": 2,
+      "wrestler_slug": "millie-waterman",
+      "school_slug": "republic",
+      "record": "44-6",
+      "opponent_name": "Sydney Stifter",
+      "opponent_school": "Belton",
+      "opponent_record": "62-1",
+      "result_type": "Fall",
+      "score": "0:45"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 125,
+      "place": 1,
+      "wrestler_slug": "temperance-lowe",
+      "school_slug": "north-kansas-city",
+      "record": "48-3",
+      "opponent_name": "Amelia Robison",
+      "opponent_school": "Northwest",
+      "opponent_record": "42-11",
+      "result_type": "Fall",
+      "score": "4:57"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 125,
+      "place": 2,
+      "wrestler_slug": "amelia-robison",
+      "school_slug": "northwest",
+      "record": "42-11",
+      "opponent_name": "Temperance Lowe",
+      "opponent_school": "North Kansas City",
+      "opponent_record": "48-3",
+      "result_type": "Fall",
+      "score": "4:57"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 130,
+      "place": 1,
+      "wrestler_slug": "scout-puryear",
+      "school_slug": "willard",
+      "record": "46-4",
+      "opponent_name": "Addison Harkins",
+      "opponent_school": "Nixa",
+      "opponent_record": "43-4",
+      "result_type": "Decision",
+      "score": "7-1"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 130,
+      "place": 2,
+      "wrestler_slug": "addison-harkins",
+      "school_slug": "nixa",
+      "record": "43-4",
+      "opponent_name": "Scout Puryear",
+      "opponent_school": "Willard",
+      "opponent_record": "46-4",
+      "result_type": "Decision",
+      "score": "7-1"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 135,
+      "place": 1,
+      "wrestler_slug": "jauzlyean-gray",
+      "school_slug": "fort-osage",
+      "record": "49-2",
+      "opponent_name": "Addison Brown",
+      "opponent_school": "Waynesville",
+      "opponent_record": "45-6",
+      "result_type": "Tech fall",
+      "score": "22-4 (6:00)"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 135,
+      "place": 2,
+      "wrestler_slug": "addison-brown",
+      "school_slug": "waynesville",
+      "record": "45-6",
+      "opponent_name": "Jauzlyean Gray",
+      "opponent_school": "Fort Osage",
+      "opponent_record": "49-2",
+      "result_type": "Tech fall",
+      "score": "22-4 (6:00)"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 140,
+      "place": 1,
+      "wrestler_slug": "kaylee-james",
+      "school_slug": "carthage",
+      "record": "51-1",
+      "opponent_name": "Ja'Ziya Miles",
+      "opponent_school": "Staley",
+      "opponent_record": "49-9",
+      "result_type": "Major decision",
+      "score": "16-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 140,
+      "place": 2,
+      "wrestler_slug": "jaziya-miles",
+      "school_slug": "staley",
+      "record": "49-9",
+      "opponent_name": "Kaylee James",
+      "opponent_school": "Carthage",
+      "opponent_record": "51-1",
+      "result_type": "Major decision",
+      "score": "16-3"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 145,
+      "place": 1,
+      "wrestler_slug": "mira-richardson",
+      "school_slug": "eureka",
+      "record": "48-2",
+      "opponent_name": "Kamryn Bourbon",
+      "opponent_school": "Nixa",
+      "opponent_record": "46-4",
+      "result_type": "Fall",
+      "score": "1:10"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 145,
+      "place": 2,
+      "wrestler_slug": "kamryn-bourbon",
+      "school_slug": "nixa",
+      "record": "46-4",
+      "opponent_name": "Mira Richardson",
+      "opponent_school": "Eureka",
+      "opponent_record": "48-2",
+      "result_type": "Fall",
+      "score": "1:10"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 155,
+      "place": 1,
+      "wrestler_slug": "natalie-edmisson",
+      "school_slug": "nixa",
+      "record": "42-7",
+      "opponent_name": "Halen Phillips",
+      "opponent_school": "Francis Howell Central",
+      "opponent_record": "43-11",
+      "result_type": "Fall",
+      "score": "3:07"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 155,
+      "place": 2,
+      "wrestler_slug": "halen-phillips",
+      "school_slug": "francis-howell-central",
+      "record": "43-11",
+      "opponent_name": "Natalie Edmisson",
+      "opponent_school": "Nixa",
+      "opponent_record": "42-7",
+      "result_type": "Fall",
+      "score": "3:07"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 170,
+      "place": 1,
+      "wrestler_slug": "emily-brixey",
+      "school_slug": "willard",
+      "record": "41-3",
+      "opponent_name": "Chandni Banks",
+      "opponent_school": "Timberland",
+      "opponent_record": "15-2",
+      "result_type": "Decision",
+      "score": "7-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 170,
+      "place": 2,
+      "wrestler_slug": "chandni-banks",
+      "school_slug": "timberland",
+      "record": "15-2",
+      "opponent_name": "Emily Brixey",
+      "opponent_school": "Willard",
+      "opponent_record": "41-3",
+      "result_type": "Decision",
+      "score": "7-0"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 190,
+      "place": 1,
+      "wrestler_slug": "kendall-angelo",
+      "school_slug": "oak-park",
+      "record": "50-1",
+      "opponent_name": "Alayna Leslie",
+      "opponent_school": "Staley",
+      "opponent_record": "45-9",
+      "result_type": "Major decision",
+      "score": "15-5"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 190,
+      "place": 2,
+      "wrestler_slug": "alayna-leslie",
+      "school_slug": "staley",
+      "record": "45-9",
+      "opponent_name": "Kendall Angelo",
+      "opponent_school": "Oak Park",
+      "opponent_record": "50-1",
+      "result_type": "Major decision",
+      "score": "15-5"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 235,
+      "place": 1,
+      "wrestler_slug": "alexis-stinson",
+      "school_slug": "liberty",
+      "record": "47-0",
+      "opponent_name": "Sophiea Quinn",
+      "opponent_school": "Lebanon",
+      "opponent_record": "40-3",
+      "result_type": "Fall",
+      "score": "1:13"
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "weight": 235,
+      "place": 2,
+      "wrestler_slug": "sophiea-quinn",
+      "school_slug": "lebanon",
+      "record": "40-3",
+      "opponent_name": "Alexis Stinson",
+      "opponent_school": "Liberty",
+      "opponent_record": "47-0",
+      "result_type": "Fall",
+      "score": "1:13"
+    }
+  ],
+  "team_scores": [
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "school_slug": "kearney",
+      "place": 1,
+      "points": 130.5
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "school_slug": "ste-genevieve",
+      "place": 2,
+      "points": 111
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "school_slug": "odessa",
+      "place": 3,
+      "points": 66
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-1",
+      "school_slug": "st-charles-west",
+      "place": 4,
+      "points": 64
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "school_slug": "nixa",
+      "place": 1,
+      "points": 122.5
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "school_slug": "willard",
+      "place": 2,
+      "points": 114
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "school_slug": "troy-buchanan",
+      "place": 3,
+      "points": 96
+    },
+    {
+      "event_slug": "2026-mshsaa-girls-state-class-2",
+      "school_slug": "liberty",
+      "place": 4,
+      "points": 95
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-1",
+      "school_slug": "kearney",
+      "place": 1,
+      "points": 102
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-1",
+      "school_slug": "brookfield",
+      "place": 2,
+      "points": 94
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-1",
+      "school_slug": "mid-buchanan",
+      "place": 3,
+      "points": 74
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-1",
+      "school_slug": "st-charles-west",
+      "place": 4,
+      "points": 68
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-2",
+      "school_slug": "nixa",
+      "place": 1,
+      "points": 139.5
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-2",
+      "school_slug": "francis-howell-central",
+      "place": 2,
+      "points": 88
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-2",
+      "school_slug": "liberty",
+      "place": 2,
+      "points": 88
+    },
+    {
+      "event_slug": "2025-mshsaa-girls-state-class-2",
+      "school_slug": "troy-buchanan",
+      "place": 3,
+      "points": 87
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-1",
+      "school_slug": "kearney",
+      "place": 1,
+      "points": 80
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-1",
+      "school_slug": "brookfield",
+      "place": 2,
+      "points": 79
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-1",
+      "school_slug": "odessa",
+      "place": 3,
+      "points": 71
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-1",
+      "school_slug": "oak-grove",
+      "place": 4,
+      "points": 65.5
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-2",
+      "school_slug": "francis-howell-central",
+      "place": 1,
+      "points": 125.5
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-2",
+      "school_slug": "nixa",
+      "place": 2,
+      "points": 125
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-2",
+      "school_slug": "lebanon",
+      "place": 3,
+      "points": 124.5
+    },
+    {
+      "event_slug": "2024-mshsaa-girls-state-class-2",
+      "school_slug": "liberty",
+      "place": 4,
+      "points": 95
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-1",
+      "school_slug": "kearney",
+      "place": 1,
+      "points": 75.5
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-1",
+      "school_slug": "brookfield",
+      "place": 2,
+      "points": 75
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-1",
+      "school_slug": "cassville",
+      "place": 3,
+      "points": 62
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-1",
+      "school_slug": "cameron",
+      "place": 4,
+      "points": 57
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-2",
+      "school_slug": "lebanon",
+      "place": 1,
+      "points": 134.5
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-2",
+      "school_slug": "marquette",
+      "place": 2,
+      "points": 105
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-2",
+      "school_slug": "liberty",
+      "place": 3,
+      "points": 97
+    },
+    {
+      "event_slug": "2023-mshsaa-girls-state-class-2",
+      "school_slug": "nixa",
+      "place": 4,
+      "points": 89
+    },
+    {
+      "event_slug": "2022-mshsaa-girls-state",
+      "school_slug": "lebanon",
+      "place": 1,
+      "points": 133
+    },
+    {
+      "event_slug": "2022-mshsaa-girls-state",
+      "school_slug": "nixa",
+      "place": 2,
+      "points": 91
+    },
+    {
+      "event_slug": "2022-mshsaa-girls-state",
+      "school_slug": "lafayette-wildwood",
+      "place": 3,
+      "points": 60.5
+    },
+    {
+      "event_slug": "2022-mshsaa-girls-state",
+      "school_slug": "park-hill",
+      "place": 4,
+      "points": 60
+    },
+    {
+      "event_slug": "2021-mshsaa-girls-state",
+      "school_slug": "lebanon",
+      "place": 1,
+      "points": 101
+    },
+    {
+      "event_slug": "2021-mshsaa-girls-state",
+      "school_slug": "lafayette-wildwood",
+      "place": 2,
+      "points": 81.5
+    },
+    {
+      "event_slug": "2021-mshsaa-girls-state",
+      "school_slug": "washington",
+      "place": 3,
+      "points": 61
+    },
+    {
+      "event_slug": "2021-mshsaa-girls-state",
+      "school_slug": "harrisonville",
+      "place": 4,
+      "points": 59
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "harrisonville",
+      "place": 1,
+      "points": 76
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "lafayette-wildwood",
+      "place": 2,
+      "points": 73.5
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "holt",
+      "place": 3,
+      "points": 69.5
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "st-charles",
+      "place": 4,
+      "points": 60
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "cameron",
+      "place": 4,
+      "points": 60
+    },
+    {
+      "event_slug": "2020-mshsaa-girls-state",
+      "school_slug": "plattsburg",
+      "place": 4,
+      "points": 60
+    },
+    {
+      "event_slug": "2019-mshsaa-girls-state",
+      "school_slug": "lebanon",
+      "place": 1,
+      "points": 87
+    },
+    {
+      "event_slug": "2019-mshsaa-girls-state",
+      "school_slug": "lafayette-wildwood",
+      "place": 2,
+      "points": 81
+    },
+    {
+      "event_slug": "2019-mshsaa-girls-state",
+      "school_slug": "ste-genevieve",
+      "place": 3,
+      "points": 56.5
+    },
+    {
+      "event_slug": "2019-mshsaa-girls-state",
+      "school_slug": "mccluer-north",
+      "place": 4,
+      "points": 49
+    }
+  ],
+  "rankings": [],
+  "feed_sources": [
+    {
+      "name": "MissouriWrestling.com Women's",
+      "url": "https://www.missouriwrestling.com/category/womens/feed/",
+      "site_url": "https://www.missouriwrestling.com/category/womens/",
+      "keywords": [],
+      "active": true
+    },
+    {
+      "name": "MissouriWrestling.com",
+      "url": "https://www.missouriwrestling.com/feed/",
+      "site_url": "https://www.missouriwrestling.com/",
+      "keywords": [
+        "girls",
+        "women"
+      ],
+      "active": true
+    },
+    {
+      "name": "USA Wrestling",
+      "url": "https://www.themat.com/rss.xml",
+      "site_url": "https://www.themat.com/",
+      "keywords": [
+        "girls",
+        "women",
+        "female"
+      ],
+      "active": true
+    }
+  ],
+  "feed_items": [],
+  "products": [
+    {
+      "name": "MATBLAZER women's wrestling shoe",
+      "brand": "ASICS",
+      "category": "Shoes",
+      "retailer": "ASICS",
+      "url": "https://www.asics.com/us/en-us/womens-wrestling-shoes/c/aa20207000/",
+      "blurb": "Built on a women's last with a narrower heel. Comes in youth girls' sizes too.",
+      "featured": true,
+      "sort": 1,
+      "image_url": null,
+      "price_text": null
+    },
+    {
+      "name": "Hildebrandt wrestling shoe",
+      "brand": "RUDIS",
+      "category": "Shoes",
+      "retailer": "RUDIS",
+      "url": "https://www.rudis.com/collections/female-wrestling-shoes",
+      "blurb": "Designed with Olympic medalist Sarah Hildebrandt for the female foot. Youth and women's sizes.",
+      "featured": true,
+      "sort": 2,
+      "image_url": null,
+      "price_text": null
+    },
+    {
+      "name": "Kids' Hildebrandt wrestling shoe",
+      "brand": "RUDIS",
+      "category": "Shoes",
+      "retailer": "DICK'S Sporting Goods",
+      "url": "https://www.dickssportinggoods.com/p/rudis-kids-hildebrandt-wrestling-shoes-25rudywresyhldbrndfmi/25rudywresyhldbrndfmi",
+      "blurb": "The youth version, for middle schoolers and club wrestlers.",
+      "featured": false,
+      "sort": 3,
+      "image_url": null,
+      "price_text": null
+    },
+    {
+      "name": "Women's MATBLAZER",
+      "brand": "ASICS",
+      "category": "Shoes",
+      "retailer": "DICK'S Sporting Goods",
+      "url": "https://www.dickssportinggoods.com/p/asics-womens-matblazer-wrestling-shoes-25asiwwreswmtblzrxadc/25asiwwreswmtblzrxadc",
+      "blurb": "The same shoe, available from a store you can try it on at.",
+      "featured": false,
+      "sort": 4,
+      "image_url": null,
+      "price_text": null
+    }
+  ],
+  "articles": [
+    {
+      "slug": "kearney-four-straight-nixa-repeats-2026-state",
+      "title": "Kearney makes it four straight; Nixa repeats in Class 2",
+      "dek": "The 2026 state finals at Mizzou Arena, by the numbers.",
+      "author": "QueenPin staff",
+      "published_at": "2026-03-02T12:00:00Z",
+      "status": "published",
+      "cover_url": null,
+      "body": "Kearney won its fourth consecutive Class 1 team title at Mizzou Arena, scoring 130.5 points to finish ahead of Ste. Genevieve (111), Odessa (66) and St. Charles West (64). Two Bulldogs won individual titles: Zolah Williams at 105 and Carli Vargas at 190.\n\nIn Class 2, Nixa defended its 2025 title with 122.5 points. Willard was second with 114, then Troy Buchanan (96) and Liberty (95). Natalie Edmisson won the 155-pound title for Nixa.\n\n## Unbeaten champions\n\nThree girls finished their seasons without a loss:\n\n- **Jayden Keller**, Brookfield, Class 1 at 110 (59-0)\n- **Mabel Rogers**, Republic, Class 2 at 115 (42-0)\n- **Alexis Stinson**, Liberty, Class 2 at 235 (47-0)\n\n## Family titles\n\nLiberty's Breeden sisters both won: Lilly at 100 and Sandy at 105. Liberty finished with three Class 2 champions, the most of any school.\n\nSee every finals match on the [Class 1](/results/2026-mshsaa-girls-state-class-1) and [Class 2](/results/2026-mshsaa-girls-state-class-2) results pages. Official results are posted by [MSHSAA](https://www.mshsaa.org/Activities/PostseasonResult.aspx?alg=79)."
+    },
+    {
+      "slug": "girls-state-moves-to-hearnes-2027",
+      "title": "Girls state gets its own weekend at Hearnes Center in 2027",
+      "dek": "Starting this season, the girls tournament runs a week before the boys.",
+      "author": "QueenPin staff",
+      "published_at": "2026-12-04T12:00:00Z",
+      "status": "published",
+      "cover_url": null,
+      "body": "For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.\n\nThe 2027 girls tournament is set for **February 18–20 at the Hearnes Center** in Columbia. The boys wrestle the following weekend, February 25–27, at Mizzou Arena. The MSHSAA Board of Directors approved the change at its June 2025 meeting.\n\nGirls wrestling has run in two classes since 2023. MSHSAA has said more classes could follow as participation keeps growing.\n\nFuture girls dates already on the calendar:\n\n- 2028: February 17–19, Hearnes Center\n- 2029: February 15–17, Hearnes Center\n\nEvent details will be posted on MSHSAA's [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer."
+    }
+  ]
+}
