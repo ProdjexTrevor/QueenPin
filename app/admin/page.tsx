@@ -131,7 +131,7 @@ function Results() {
         <div className="row">
           <label>Season<input name="season" placeholder="2026-27" /></label>
           <label>Type<select name="level" defaultValue="tournament"><option value="tournament">Tournament</option><option value="dual">Dual</option><option value="district">District</option><option value="state">State</option><option value="national">National</option></select></label>
-          <label>Class<select name="class" defaultValue=""><option value="">Open</option><option value="1">Class 1</option><option value="2">Class 2</option></select></label>
+          <label>Class<select name="class" defaultValue=""><option value="">Open</option><option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option></select></label>
         </div>
         <div className="row">
           <label>Start date<input type="date" name="start_date" /></label>
@@ -242,7 +242,16 @@ async function Schools({ edit }: { edit?: string }) {
   return (
     <>
       <h2>Schools</h2>
-      <p className="meta">Schools are created automatically when results or rankings mention them. Fill in class, district and city here.</p>
+      <p className="meta">Schools are created automatically when results or rankings mention them. Pick a school to fill in its city or website.</p>
+      <details style={{ margin: "12px 0 20px" }}>
+        <summary><strong>Update classes and districts for a new season</strong></summary>
+        <form action={A.importAssignments} className="stack" style={{ marginTop: 12 }}>
+          <p className="meta">Copy MSHSAA&apos;s Class and District Assignments list for girls&apos; wrestling into a spreadsheet, then paste it here. Schools not already listed are added.</p>
+          <label>Season<input name="season" placeholder="2027-28" required /></label>
+          <label>Assignments CSV<textarea className="code" name="csv" required defaultValue={"class,district,school\n1,1,Bishop DuBourg\n"} /></label>
+          <button className="btn">Update assignments</button>
+        </form>
+      </details>
       {cur && (
         <form action={A.saveSchool} className="stack">
           <input type="hidden" name="id" value={cur.id} />
@@ -252,7 +261,7 @@ async function Schools({ edit }: { edit?: string }) {
             <label>Website<input name="website" type="url" defaultValue={cur.website ?? ""} /></label>
           </div>
           <div className="row">
-            <label>Class<select name="class" defaultValue={cur.class ?? ""}><option value="">Unknown</option><option value="1">Class 1</option><option value="2">Class 2</option></select></label>
+            <label>Class<select name="class" defaultValue={cur.class ?? ""}><option value="">Unknown</option><option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option></select></label>
             <label>Class season<input name="class_season" defaultValue={cur.class_season ?? ""} placeholder="2026-27" /></label>
             <label>District<input name="district" defaultValue={cur.district ?? ""} /></label>
           </div>

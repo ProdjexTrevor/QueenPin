@@ -8,7 +8,7 @@ export const metadata = { title: "Rankings" };
 export default async function Rankings({ searchParams }: { searchParams: Promise<{ weight?: string; class?: string }> }) {
   const sp = await searchParams;
   const weight = WEIGHTS.includes(Number(sp.weight)) ? Number(sp.weight) : null;
-  const cls = sp.class === "1" || sp.class === "2" ? Number(sp.class) : null;
+  const cls = ["1", "2", "3"].includes(sp.class ?? "") ? Number(sp.class) : null;
   const [{ latest, rows }, champs] = await Promise.all([getRankings(), getChampions("2025-26")]);
   const shown = rows.filter((r) => (!weight || r.weight === weight) && (!cls || r.class === cls));
   const weights = weight ? [weight] : WEIGHTS;
@@ -30,9 +30,10 @@ export default async function Rankings({ searchParams }: { searchParams: Promise
         {WEIGHTS.map((w) => <li key={w}><Link href={href(w, cls)} aria-current={weight === w ? "true" : undefined}>{w}</Link></li>)}
       </ul>
       <ul className="chips" aria-label="Class">
-        <li><Link href={href(weight, null)} aria-current={!cls ? "true" : undefined}>Both classes</Link></li>
+        <li><Link href={href(weight, null)} aria-current={!cls ? "true" : undefined}>All classes</Link></li>
         <li><Link href={href(weight, 1)} aria-current={cls === 1 ? "true" : undefined}>Class 1</Link></li>
         <li><Link href={href(weight, 2)} aria-current={cls === 2 ? "true" : undefined}>Class 2</Link></li>
+        <li><Link href={href(weight, 3)} aria-current={cls === 3 ? "true" : undefined}>Class 3</Link></li>
       </ul>
 
       {rows.length === 0 ? (

@@ -25,10 +25,10 @@ export default function Guide() {
           </section>
           <section id="season">
             <h2>The season</h2>
-            <p>MSHSAA sanctioned girls&apos; wrestling in 2018-19 and has run it in two classes since 2023. The season builds to district tournaments, where wrestlers qualify for state.</p>
+            <p>MSHSAA sanctioned girls&apos; wrestling in 2018-19. It ran in two classes from 2023 through 2025-26, and grows to three classes in 2026-27, with 240 teams split by enrollment. The season builds to district tournaments, where wrestlers qualify for state.</p>
             <ol className="steps">
               <li><strong>Regular season.</strong> Duals and tournaments from late fall through winter. Coaches post match results on Trackwrestling.</li>
-              <li><strong>Districts.</strong> Each class is split into districts, and top finishers at each weight move on to state.</li>
+              <li><strong>Districts.</strong> Each class is split into four districts, and top finishers at each weight move on to state. See every school&apos;s district on the <Link href="/high-school">high school page</Link>.</li>
               <li><strong>State.</strong> In 2027 the girls get their own weekend for the first time: February 18–20 at the Hearnes Center in Columbia.</li>
             </ol>
             <p>MSHSAA posts class and district assignments, the wrestling manual and the state schedule on its <a href="https://www.mshsaa.org/Activities/Info/Wrestling.aspx">wrestling page</a>.</p>

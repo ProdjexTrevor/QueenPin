@@ -1,0 +1,1206 @@
+{
+ "season": "2026-27",
+ "source": "https://www.mshsaa.org/Activities/ClassAndDistrictAssignments.aspx?alg=79&class=1",
+ "schools": [
+  {
+   "name": "Bishop DuBourg",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Brentwood",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Cardinal Ritter",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Central (Park Hills)",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Dexter",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Gateway Science Charter",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Hancock",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Herculaneum",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Kelly",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Kennett",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Lift for Life Academy Charter",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "MICDS",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Maplewood-Richmond Hts.",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Miller Career Academy",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Normandy Collaborative",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Notre Dame (Cape Girardeau)",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Owensville",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Potosi",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Principia",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Roosevelt",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "STEAM Academy",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Saxony Lutheran",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "St. Clair",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "St. James",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "St. Pius X (Festus)",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Ste. Genevieve",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Steelville",
+   "class": 1,
+   "district": "1"
+  },
+  {
+   "name": "Blair Oaks",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Boonville",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Brookfield",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "California",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Carrollton",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Centralia",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Chillicothe",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Eldon",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Fatima",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Fulton",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Hallsville",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Highland",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Lutheran St. Charles",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Macon",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Marceline",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Moberly",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "North Callaway",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Osage",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Palmyra",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "South Callaway",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Southern Boone",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "St. Charles West",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Tipton",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Trenton",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Versailles",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Winfield",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Wright City",
+   "class": 1,
+   "district": "2"
+  },
+  {
+   "name": "Adrian",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Aurora",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Buffalo",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Butler",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Cassville",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Clinton",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Cole Camp",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Diamond",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "El Dorado Springs",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Fair Grove",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Holden",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Hollister",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Knob Noster",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Lafayette County",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Lexington",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Lone Jack",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Nevada",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Oak Grove",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Odessa",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Reeds Spring",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Seneca",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Sherwood",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Springfield Catholic",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Stover",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Strafford",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Warsaw",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Windsor",
+   "class": 1,
+   "district": "3"
+  },
+  {
+   "name": "Albany",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Cameron",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Center",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Craig",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "East Buchanan",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Ewing Marion Kauffman",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Gallatin",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Guadalupe Centers Charter",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Lathrop",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Lawson",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Maryville",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Maysville",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Mid-Buchanan",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "North Andrew",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Penney",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Plattsburg",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Polo",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Richmond",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Rock Port",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "South Harrison",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "St. Joseph Christian",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "St. Michael the Archangel",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "St. Pius X (Kansas City)",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Stanberry",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Tarkio",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "University Academy Charter",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "West Platte",
+   "class": 1,
+   "district": "4"
+  },
+  {
+   "name": "Affton",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Central (Cape Girardeau)",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Clayton",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Confluence Prep Academy Charter",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "DeSoto",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Festus",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Gateway",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Hazelwood East",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Hillsboro",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "John Burroughs",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "McCluer",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "McCluer North",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "North County",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Rockwood Summit",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Sikeston",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Webster Groves",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Windsor (Imperial)",
+   "class": 2,
+   "district": "1"
+  },
+  {
+   "name": "Capital City",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Ft. Zumwalt East",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Ft. Zumwalt South",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Hannibal",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Holt",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Jefferson City",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Kirksville",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Mexico",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Orchard Farm",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Pacific",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Parkway Central",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Parkway North",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "St. Charles",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Sullivan",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Union",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Warrenton",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Washington",
+   "class": 2,
+   "district": "2"
+  },
+  {
+   "name": "Belton",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Bolivar",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Camdenton",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Carl Junction",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Central (Springfield)",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Harrisonville",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Hillcrest",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Lebanon",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Logan-Rogersville",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Marshfield",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "McDonald County",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Monett",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Parkview",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Pleasant Hill",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Warrensburg",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "West Plains",
+   "class": 2,
+   "district": "3"
+  },
+  {
+   "name": "Benton",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Central (Kansas City)",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "East (Kansas City)",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Excelsior Springs",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Grandview",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Kearney",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Lincoln College Prep",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Marshall",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Northeast (Kansas City)",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Raytown",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Raytown South",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Savannah",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Smithville",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "St. Teresa's Academy",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Van Horn",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Winnetonka",
+   "class": 2,
+   "district": "4"
+  },
+  {
+   "name": "Eureka",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Farmington",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Fox",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Jackson",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Kirkwood",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Ladue Horton Watkins",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Lafayette (Wildwood)",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Lindbergh",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Marquette",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Mehlville",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Northwest (Cedar Hill)",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Oakville",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Parkway South",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Parkway West",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Poplar Bluff",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Rolla",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Seckman",
+   "class": 3,
+   "district": "1"
+  },
+  {
+   "name": "Battle",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Francis Howell",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Francis Howell Central",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Francis Howell North",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Ft. Zumwalt North",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Ft. Zumwalt West",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Hazelwood Central",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Hazelwood West",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Hickman",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Liberty (Wentzville)",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "North Point",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Pattonville",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Ritenour",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Rock Bridge",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Timberland",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Troy Buchanan",
+   "class": 3,
+   "district": "2"
+  },
+  {
+   "name": "Branson",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Carthage",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Glendale",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Joplin",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Kickapoo",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Lee's Summit",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Lee's Summit West",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Neosho",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Nixa",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Ozark",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Raymore-Peculiar",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Republic",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Ruskin",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Smith-Cotton",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Waynesville",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Webb City",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Willard",
+   "class": 3,
+   "district": "3"
+  },
+  {
+   "name": "Blue Springs",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Blue Springs South",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Central (St. Joseph)",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Fort Osage",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Grain Valley",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Lee's Summit North",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Liberty",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Liberty North",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "North Kansas City",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Oak Park",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Park Hill",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Park Hill South",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Platte County",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Staley",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "Truman",
+   "class": 3,
+   "district": "4"
+  },
+  {
+   "name": "William Chrisman",
+   "class": 3,
+   "district": "4"
+  }
+ ]
+}

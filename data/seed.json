@@ -20,486 +20,2160 @@
       "slug": "ste-genevieve",
       "name": "Ste. Genevieve",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "blair-oaks",
       "name": "Blair Oaks",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "kearney",
       "name": "Kearney",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "festus",
       "name": "Festus",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "brookfield",
       "name": "Brookfield",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "lone-jack",
       "name": "Lone Jack",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "marshfield",
       "name": "Marshfield",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "ft-zumwalt-south",
       "name": "Ft. Zumwalt South",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "fulton",
       "name": "Fulton",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "principia",
       "name": "Principia",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "odessa",
       "name": "Odessa",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "carl-junction",
       "name": "Carl Junction",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "harrisonville",
       "name": "Harrisonville",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "polo",
       "name": "Polo",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "southern-boone",
       "name": "Southern Boone",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "moberly",
       "name": "Moberly",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "lafayette-county",
       "name": "Lafayette County",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "adrian",
       "name": "Adrian",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "st-charles-west",
       "name": "St. Charles West",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "kirksville",
       "name": "Kirksville",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "gallatin",
       "name": "Gallatin",
       "class": 1,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "rockwood-summit",
       "name": "Rockwood Summit",
-      "class": 1,
-      "class_season": "2025-26",
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "liberty",
       "name": "Liberty",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "francis-howell-central",
       "name": "Francis Howell Central",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "troy-buchanan",
       "name": "Troy Buchanan",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "jackson",
       "name": "Jackson",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "blue-springs-south",
       "name": "Blue Springs South",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "republic",
       "name": "Republic",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "branson",
       "name": "Branson",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "belton",
       "name": "Belton",
       "class": 2,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "north-kansas-city",
       "name": "North Kansas City",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
-      "slug": "northwest",
-      "name": "Northwest",
-      "class": 2,
-      "class_season": "2025-26",
+      "slug": "northwest-cedar-hill",
+      "name": "Northwest (Cedar Hill)",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "willard",
       "name": "Willard",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "nixa",
       "name": "Nixa",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "fort-osage",
       "name": "Fort Osage",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "waynesville",
       "name": "Waynesville",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "carthage",
       "name": "Carthage",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "staley",
       "name": "Staley",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "eureka",
       "name": "Eureka",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "timberland",
       "name": "Timberland",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "oak-park",
       "name": "Oak Park",
-      "class": 2,
-      "class_season": "2025-26",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "lebanon",
       "name": "Lebanon",
       "class": 2,
-      "class_season": "2025-26",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "mid-buchanan",
       "name": "Mid-Buchanan",
       "class": 1,
-      "class_season": "2024-25",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "oak-grove",
       "name": "Oak Grove",
       "class": 1,
-      "class_season": "2023-24",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "cassville",
       "name": "Cassville",
       "class": 1,
-      "class_season": "2022-23",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "3",
       "website": null
     },
     {
       "slug": "cameron",
       "name": "Cameron",
       "class": 1,
-      "class_season": "2022-23",
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "marquette",
       "name": "Marquette",
-      "class": 2,
-      "class_season": "2022-23",
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "lafayette-wildwood",
       "name": "Lafayette (Wildwood)",
-      "class": null,
-      "class_season": null,
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
       "website": null
     },
     {
       "slug": "park-hill",
       "name": "Park Hill",
-      "class": null,
-      "class_season": null,
+      "class": 3,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "washington",
       "name": "Washington",
-      "class": null,
-      "class_season": null,
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "holt",
       "name": "Holt",
-      "class": null,
-      "class_season": null,
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "st-charles",
       "name": "St. Charles",
-      "class": null,
-      "class_season": null,
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "2",
       "website": null
     },
     {
       "slug": "plattsburg",
       "name": "Plattsburg",
-      "class": null,
-      "class_season": null,
+      "class": 1,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "4",
       "website": null
     },
     {
       "slug": "mccluer-north",
       "name": "McCluer North",
-      "class": null,
-      "class_season": null,
+      "class": 2,
+      "class_season": "2026-27",
       "city": null,
-      "district": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "bishop-dubourg",
+      "name": "Bishop DuBourg",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "brentwood",
+      "name": "Brentwood",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "cardinal-ritter",
+      "name": "Cardinal Ritter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "central-park-hills",
+      "name": "Central (Park Hills)",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "dexter",
+      "name": "Dexter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "gateway-science-charter",
+      "name": "Gateway Science Charter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "hancock",
+      "name": "Hancock",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "herculaneum",
+      "name": "Herculaneum",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "kelly",
+      "name": "Kelly",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "kennett",
+      "name": "Kennett",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "lift-for-life-academy-charter",
+      "name": "Lift for Life Academy Charter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "micds",
+      "name": "MICDS",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "maplewood-richmond-hts",
+      "name": "Maplewood-Richmond Hts.",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "miller-career-academy",
+      "name": "Miller Career Academy",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "normandy-collaborative",
+      "name": "Normandy Collaborative",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "notre-dame-cape-girardeau",
+      "name": "Notre Dame (Cape Girardeau)",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "owensville",
+      "name": "Owensville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "potosi",
+      "name": "Potosi",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "roosevelt",
+      "name": "Roosevelt",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "steam-academy",
+      "name": "STEAM Academy",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "saxony-lutheran",
+      "name": "Saxony Lutheran",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "st-clair",
+      "name": "St. Clair",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "st-james",
+      "name": "St. James",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "st-pius-x-festus",
+      "name": "St. Pius X (Festus)",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "steelville",
+      "name": "Steelville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "boonville",
+      "name": "Boonville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "california",
+      "name": "California",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "carrollton",
+      "name": "Carrollton",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "centralia",
+      "name": "Centralia",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "chillicothe",
+      "name": "Chillicothe",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "eldon",
+      "name": "Eldon",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "fatima",
+      "name": "Fatima",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "hallsville",
+      "name": "Hallsville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "highland",
+      "name": "Highland",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "lutheran-st-charles",
+      "name": "Lutheran St. Charles",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "macon",
+      "name": "Macon",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "marceline",
+      "name": "Marceline",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "north-callaway",
+      "name": "North Callaway",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "osage",
+      "name": "Osage",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "palmyra",
+      "name": "Palmyra",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "south-callaway",
+      "name": "South Callaway",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "tipton",
+      "name": "Tipton",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "trenton",
+      "name": "Trenton",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "versailles",
+      "name": "Versailles",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "winfield",
+      "name": "Winfield",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "wright-city",
+      "name": "Wright City",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "aurora",
+      "name": "Aurora",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "buffalo",
+      "name": "Buffalo",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "butler",
+      "name": "Butler",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "clinton",
+      "name": "Clinton",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "cole-camp",
+      "name": "Cole Camp",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "diamond",
+      "name": "Diamond",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "el-dorado-springs",
+      "name": "El Dorado Springs",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "fair-grove",
+      "name": "Fair Grove",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "holden",
+      "name": "Holden",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "hollister",
+      "name": "Hollister",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "knob-noster",
+      "name": "Knob Noster",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "lexington",
+      "name": "Lexington",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "nevada",
+      "name": "Nevada",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "reeds-spring",
+      "name": "Reeds Spring",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "seneca",
+      "name": "Seneca",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "sherwood",
+      "name": "Sherwood",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "springfield-catholic",
+      "name": "Springfield Catholic",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "stover",
+      "name": "Stover",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "strafford",
+      "name": "Strafford",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "warsaw",
+      "name": "Warsaw",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "windsor",
+      "name": "Windsor",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "albany",
+      "name": "Albany",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "center",
+      "name": "Center",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "craig",
+      "name": "Craig",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "east-buchanan",
+      "name": "East Buchanan",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "ewing-marion-kauffman",
+      "name": "Ewing Marion Kauffman",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "guadalupe-centers-charter",
+      "name": "Guadalupe Centers Charter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "lathrop",
+      "name": "Lathrop",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "lawson",
+      "name": "Lawson",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "maryville",
+      "name": "Maryville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "maysville",
+      "name": "Maysville",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "north-andrew",
+      "name": "North Andrew",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "penney",
+      "name": "Penney",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "richmond",
+      "name": "Richmond",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "rock-port",
+      "name": "Rock Port",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "south-harrison",
+      "name": "South Harrison",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "st-joseph-christian",
+      "name": "St. Joseph Christian",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "st-michael-the-archangel",
+      "name": "St. Michael the Archangel",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "st-pius-x-kansas-city",
+      "name": "St. Pius X (Kansas City)",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "stanberry",
+      "name": "Stanberry",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "tarkio",
+      "name": "Tarkio",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "university-academy-charter",
+      "name": "University Academy Charter",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "west-platte",
+      "name": "West Platte",
+      "class": 1,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "affton",
+      "name": "Affton",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "central-cape-girardeau",
+      "name": "Central (Cape Girardeau)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "clayton",
+      "name": "Clayton",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "confluence-prep-academy-charter",
+      "name": "Confluence Prep Academy Charter",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "desoto",
+      "name": "DeSoto",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "gateway",
+      "name": "Gateway",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "hazelwood-east",
+      "name": "Hazelwood East",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "hillsboro",
+      "name": "Hillsboro",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "john-burroughs",
+      "name": "John Burroughs",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "mccluer",
+      "name": "McCluer",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "north-county",
+      "name": "North County",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "sikeston",
+      "name": "Sikeston",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "webster-groves",
+      "name": "Webster Groves",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "windsor-imperial",
+      "name": "Windsor (Imperial)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "capital-city",
+      "name": "Capital City",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "ft-zumwalt-east",
+      "name": "Ft. Zumwalt East",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "hannibal",
+      "name": "Hannibal",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "jefferson-city",
+      "name": "Jefferson City",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "orchard-farm",
+      "name": "Orchard Farm",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "pacific",
+      "name": "Pacific",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "parkway-central",
+      "name": "Parkway Central",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "parkway-north",
+      "name": "Parkway North",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "sullivan",
+      "name": "Sullivan",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "union",
+      "name": "Union",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "warrenton",
+      "name": "Warrenton",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "bolivar",
+      "name": "Bolivar",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "camdenton",
+      "name": "Camdenton",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "central-springfield",
+      "name": "Central (Springfield)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "hillcrest",
+      "name": "Hillcrest",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "logan-rogersville",
+      "name": "Logan-Rogersville",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "mcdonald-county",
+      "name": "McDonald County",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "monett",
+      "name": "Monett",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "parkview",
+      "name": "Parkview",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "pleasant-hill",
+      "name": "Pleasant Hill",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "warrensburg",
+      "name": "Warrensburg",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "west-plains",
+      "name": "West Plains",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "benton",
+      "name": "Benton",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "central-kansas-city",
+      "name": "Central (Kansas City)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "east-kansas-city",
+      "name": "East (Kansas City)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "excelsior-springs",
+      "name": "Excelsior Springs",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "grandview",
+      "name": "Grandview",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "lincoln-college-prep",
+      "name": "Lincoln College Prep",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "marshall",
+      "name": "Marshall",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "northeast-kansas-city",
+      "name": "Northeast (Kansas City)",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "raytown",
+      "name": "Raytown",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "raytown-south",
+      "name": "Raytown South",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "savannah",
+      "name": "Savannah",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "smithville",
+      "name": "Smithville",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "st-teresas-academy",
+      "name": "St. Teresa's Academy",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "van-horn",
+      "name": "Van Horn",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "winnetonka",
+      "name": "Winnetonka",
+      "class": 2,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "farmington",
+      "name": "Farmington",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "fox",
+      "name": "Fox",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "kirkwood",
+      "name": "Kirkwood",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "ladue-horton-watkins",
+      "name": "Ladue Horton Watkins",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "lindbergh",
+      "name": "Lindbergh",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "mehlville",
+      "name": "Mehlville",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "oakville",
+      "name": "Oakville",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "parkway-south",
+      "name": "Parkway South",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "parkway-west",
+      "name": "Parkway West",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "poplar-bluff",
+      "name": "Poplar Bluff",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "rolla",
+      "name": "Rolla",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "seckman",
+      "name": "Seckman",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "1",
+      "website": null
+    },
+    {
+      "slug": "battle",
+      "name": "Battle",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "francis-howell",
+      "name": "Francis Howell",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "francis-howell-north",
+      "name": "Francis Howell North",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "ft-zumwalt-north",
+      "name": "Ft. Zumwalt North",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "ft-zumwalt-west",
+      "name": "Ft. Zumwalt West",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "hazelwood-central",
+      "name": "Hazelwood Central",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "hazelwood-west",
+      "name": "Hazelwood West",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "hickman",
+      "name": "Hickman",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "liberty-wentzville",
+      "name": "Liberty (Wentzville)",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "north-point",
+      "name": "North Point",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "pattonville",
+      "name": "Pattonville",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "ritenour",
+      "name": "Ritenour",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "rock-bridge",
+      "name": "Rock Bridge",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "2",
+      "website": null
+    },
+    {
+      "slug": "glendale",
+      "name": "Glendale",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "joplin",
+      "name": "Joplin",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "kickapoo",
+      "name": "Kickapoo",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "lees-summit",
+      "name": "Lee's Summit",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "lees-summit-west",
+      "name": "Lee's Summit West",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "neosho",
+      "name": "Neosho",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "ozark",
+      "name": "Ozark",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "raymore-peculiar",
+      "name": "Raymore-Peculiar",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "ruskin",
+      "name": "Ruskin",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "smith-cotton",
+      "name": "Smith-Cotton",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "webb-city",
+      "name": "Webb City",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "3",
+      "website": null
+    },
+    {
+      "slug": "blue-springs",
+      "name": "Blue Springs",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "central-st-joseph",
+      "name": "Central (St. Joseph)",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "grain-valley",
+      "name": "Grain Valley",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "lees-summit-north",
+      "name": "Lee's Summit North",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "liberty-north",
+      "name": "Liberty North",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "park-hill-south",
+      "name": "Park Hill South",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "platte-county",
+      "name": "Platte County",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "truman",
+      "name": "Truman",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
+      "website": null
+    },
+    {
+      "slug": "william-chrisman",
+      "name": "William Chrisman",
+      "class": 3,
+      "class_season": "2026-27",
+      "city": null,
+      "district": "4",
       "website": null
     }
   ],
@@ -741,7 +2415,7 @@
     {
       "slug": "amelia-robison",
       "name": "Amelia Robison",
-      "school_slug": "northwest",
+      "school_slug": "northwest-cedar-hill",
       "grad_year": null
     },
     {
@@ -1515,7 +3189,7 @@
       "school_slug": "north-kansas-city",
       "record": "48-3",
       "opponent_name": "Amelia Robison",
-      "opponent_school": "Northwest",
+      "opponent_school": "Northwest (Cedar Hill)",
       "opponent_record": "42-11",
       "result_type": "Fall",
       "score": "4:57"
@@ -1525,7 +3199,7 @@
       "weight": 125,
       "place": 2,
       "wrestler_slug": "amelia-robison",
-      "school_slug": "northwest",
+      "school_slug": "northwest-cedar-hill",
       "record": "42-11",
       "opponent_name": "Temperance Lowe",
       "opponent_school": "North Kansas City",
@@ -2145,7 +3819,7 @@
       "published_at": "2026-12-04T12:00:00Z",
       "status": "published",
       "cover_url": null,
-      "body": "For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.\n\nThe 2027 girls tournament is set for **February 18–20 at the Hearnes Center** in Columbia. The boys wrestle the following weekend, February 25–27, at Mizzou Arena. The MSHSAA Board of Directors approved the change at its June 2025 meeting.\n\nGirls wrestling has run in two classes since 2023. MSHSAA has said more classes could follow as participation keeps growing.\n\nFuture girls dates already on the calendar:\n\n- 2028: February 17–19, Hearnes Center\n- 2029: February 15–17, Hearnes Center\n\nEvent details will be posted on MSHSAA's [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer."
+      "body": "For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.\n\nThe 2027 girls tournament is set for **February 18–20 at the Hearnes Center** in Columbia. The boys wrestle the following weekend, February 25–27, at Mizzou Arena. The MSHSAA Board of Directors approved the change at its June 2025 meeting.\n\nThe tournament also grows this season. Girls wrestling ran in two classes from 2023 through 2025-26; for 2026-27, MSHSAA has split the 240 sponsoring teams into three classes by enrollment, with four districts in each. See every school's class and district on the [high school page](/high-school).\n\nFuture girls dates already on the calendar:\n\n- 2028: February 17–19, Hearnes Center\n- 2029: February 15–17, Hearnes Center\n\nEvent details will be posted on MSHSAA's [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer."
     }
   ]
 }

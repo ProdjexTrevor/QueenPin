@@ -148,6 +148,26 @@ export async function saveSchool(form: FormData) {
   done("schools", "School saved.");
 }
 
+// class,district,school — MSHSAA's yearly class and district list
+export async function importAssignments(form: FormData) {
+  await guard();
+  const season = str(form, "season");
+  const rows = parseCsv(String(form.get("csv") ?? ""));
+  if (!season || !rows.length) done("schools", "Enter the season and paste at least one row.", false);
+  let n = 0;
+  for (const r of rows) {
+    if (!r.school || !r.class) continue;
+    await query(
+      `insert into schools (slug, name, class, district, class_season) values ($1,$2,$3,$4,$5)
+       on conflict (slug) do update set class = excluded.class, district = excluded.district, class_season = excluded.class_season`,
+      [slugify(r.school), r.school, Number(r.class), r.district || null, season]
+    );
+    n++;
+  }
+  refresh();
+  done("schools", `Updated ${n} schools for ${season}.`);
+}
+
 // ---------- CSV imports ----------
 function parseCsv(text: string): Record<string, string>[] {
   const rows: string[][] = [];

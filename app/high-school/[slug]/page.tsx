@@ -25,8 +25,7 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
       <p className="meta"><Link href="/high-school">High school</Link></p>
       <h1>{school.name}</h1>
       <p className="lede">
-        {school.class ? `Class ${school.class} (${school.class_season})` : "Missouri high school girls' wrestling"}
-        {school.district && `, District ${school.district}`}
+        {school.class ? `Class ${school.class}${school.district ? `, District ${school.district}` : ""} (${school.class_season})` : "Missouri high school girls' wrestling"}
         {school.city && `, ${school.city}`}
       </p>
       <div className="trophy">
