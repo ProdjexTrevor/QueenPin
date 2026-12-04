@@ -430,11 +430,20 @@ insert into results (event_id, weight, place, wrestler_id, school_id, record, op
 ((select id from events where slug='2026-mshsaa-girls-state-class-2'),235,1,(select id from wrestlers where slug='alexis-stinson'),(select id from schools where slug='liberty'),'47-0','Sophiea Quinn','Lebanon','40-3','Fall','1:13'),
 ((select id from events where slug='2026-mshsaa-girls-state-class-2'),235,2,(select id from wrestlers where slug='sophiea-quinn'),(select id from schools where slug='lebanon'),'40-3','Alexis Stinson','Liberty','47-0','Fall','1:13');
 
-insert into feed_sources (name, url, site_url, keywords, active) values
-('MissouriWrestling.com Women''s','https://www.missouriwrestling.com/category/womens/feed/','https://www.missouriwrestling.com/category/womens/','{}'::text[],true),
-('MissouriWrestling.com','https://www.missouriwrestling.com/feed/','https://www.missouriwrestling.com/',array['girls','women']::text[],true),
-('USA Wrestling','https://www.themat.com/rss.xml','https://www.themat.com/',array['girls','women','female']::text[],true)
+insert into feed_sources (name, url, site_url, keywords, tab, active) values
+('MissouriWrestling.com Women''s','https://www.missouriwrestling.com/category/womens/feed/','https://www.missouriwrestling.com/category/womens/','{}'::text[],'girls',true),
+('MissouriWrestling.com','https://www.missouriwrestling.com/feed/','https://www.missouriwrestling.com/','{}'::text[],'missouri',true),
+('USA Wrestling','https://www.themat.com/rss.xml','https://www.themat.com/','{}'::text[],'wrestling',true)
 on conflict (url) do nothing;
+
+insert into resource_links (category, title, url, source, blurb, sort, checked_on) values
+('making-weight','MSHSAA Wrestling Weight Management Program manual','https://www.mshsaa.org/resources/activities/wrestling/weight%20management%20program%20manual.pdf','MSHSAA','Missouri''s rules: how minimum weight is set and how fast weight can come down.',1,'2026-12-04'),
+('making-weight','Girls Wrestling Weigh-in Guide','https://www.mshsaa.org/resources/Activities/Wrestling/MSHSAA%20Girls%20Wrestling%20Weigh-in%20Guide.pdf','MSHSAA','How weigh-ins and skin checks work for girls in Missouri.',2,'2026-12-04'),
+('making-weight','Rules in place to guard against weight cutting','https://nfhs.org/stories/rules-in-place-to-guard-against-weight-cutting-in-wrestling','NFHS','The national high school rule and who should monitor weight.',3,'2026-12-04'),
+('making-weight','Cutting weight: a major problem in wrestling','https://www.healthychildren.org/English/healthy-living/sports/Pages/Cutting-Weight-A-Major-Problem-in-Wrestling.aspx','American Academy of Pediatrics','A doctor''s explanation of why dehydrating to make weight is dangerous.',4,'2026-12-04'),
+('nutrition','Taking It to the Mat: the wrestler''s guide to optimal performance','https://www.iahsaa.org/wp-content/uploads/2019/09/TakingItToTheMatWrestlingNutrition.pdf','UMass Center for Nutrition in Sport, adapted for high school','A full guide to fueling, hydration and healthy weight for wrestlers.',1,'2026-12-04'),
+('college','NCAA women''s wrestling','https://www.ncaa.org/sports/womens-wrestling','NCAA','Championship information, manuals and rules for the newest NCAA sport.',1,'2026-12-04'),
+('college','Top 25 women''s college wrestlers to watch','https://www.ncaa.com/news/wrestling-women/article/2026-10-29/top-25-womens-wrestlers-watch-season','NCAA.com','Who leads women''s college wrestling in 2026-27.',2,'2026-12-04');
 
 insert into products (name, brand, category, retailer, url, blurb, featured, sort) values
 ('MATBLAZER women''s wrestling shoe','ASICS','Shoes','ASICS','https://www.asics.com/us/en-us/womens-wrestling-shoes/c/aa20207000/','Built on a women''s last with a narrower heel. Comes in youth girls'' sizes too.',true,1),
@@ -442,8 +451,8 @@ insert into products (name, brand, category, retailer, url, blurb, featured, sor
 ('Kids'' Hildebrandt wrestling shoe','RUDIS','Shoes','DICK''S Sporting Goods','https://www.dickssportinggoods.com/p/rudis-kids-hildebrandt-wrestling-shoes-25rudywresyhldbrndfmi/25rudywresyhldbrndfmi','The youth version, for middle schoolers and club wrestlers.',false,3),
 ('Women''s MATBLAZER','ASICS','Shoes','DICK''S Sporting Goods','https://www.dickssportinggoods.com/p/asics-womens-matblazer-wrestling-shoes-25asiwwreswmtblzrxadc/25asiwwreswmtblzrxadc','The same shoe, available from a store you can try it on at.',false,4);
 
-insert into articles (slug, title, dek, author, published_at, status, body) values
-('kearney-four-straight-nixa-repeats-2026-state','Kearney makes it four straight; Nixa repeats in Class 2','The 2026 state finals at Mizzou Arena, by the numbers.','QueenPin staff','2026-03-02T12:00:00Z','published','Kearney won its fourth consecutive Class 1 team title at Mizzou Arena, scoring 130.5 points to finish ahead of Ste. Genevieve (111), Odessa (66) and St. Charles West (64). Two Bulldogs won individual titles: Zolah Williams at 105 and Carli Vargas at 190.
+insert into articles (slug, title, dek, author, category, published_at, status, body) values
+('kearney-four-straight-nixa-repeats-2026-state','Kearney makes it four straight; Nixa repeats in Class 2','The 2026 state finals at Mizzou Arena, by the numbers.','QueenPin staff',null,'2026-03-02T12:00:00Z','published','Kearney won its fourth consecutive Class 1 team title at Mizzou Arena, scoring 130.5 points to finish ahead of Ste. Genevieve (111), Odessa (66) and St. Charles West (64). Two Bulldogs won individual titles: Zolah Williams at 105 and Carli Vargas at 190.
 
 In Class 2, Nixa defended its 2025 title with 122.5 points. Willard was second with 114, then Troy Buchanan (96) and Liberty (95). Natalie Edmisson won the 155-pound title for Nixa.
 
@@ -460,7 +469,7 @@ Three girls finished their seasons without a loss:
 Liberty''s Breeden sisters both won: Lilly at 100 and Sandy at 105. Liberty finished with three Class 2 champions, the most of any school.
 
 See every finals match on the [Class 1](/results/2026-mshsaa-girls-state-class-1) and [Class 2](/results/2026-mshsaa-girls-state-class-2) results pages. Official results are posted by [MSHSAA](https://www.mshsaa.org/Activities/PostseasonResult.aspx?alg=79).'),
-('girls-state-moves-to-hearnes-2027','Girls state gets its own weekend at Hearnes Center in 2027','Starting this season, the girls tournament runs a week before the boys.','QueenPin staff','2026-12-04T12:00:00Z','published','For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.
+('girls-state-moves-to-hearnes-2027','Girls state gets its own weekend at Hearnes Center in 2027','Starting this season, the girls tournament runs a week before the boys.','QueenPin staff',null,'2026-12-04T12:00:00Z','published','For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.
 
 The 2027 girls tournament is set for **February 18–20 at the Hearnes Center** in Columbia. The boys wrestle the following weekend, February 25–27, at Mizzou Arena. The MSHSAA Board of Directors approved the change at its June 2025 meeting.
 
@@ -471,5 +480,52 @@ Future girls dates already on the calendar:
 - 2028: February 17–19, Hearnes Center
 - 2029: February 15–17, Hearnes Center
 
-Event details will be posted on MSHSAA''s [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer.')
+Event details will be posted on MSHSAA''s [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer.'),
+('tournament-day-bag-checklist','What to pack for a tournament','A checklist for the bag, so nothing gets left on the kitchen counter at 5 a.m.','QueenPin staff','equipment','2026-12-04T13:00:00Z','published','Tournament days start early and run long. Pack the night before, and keep this list taped inside the bag.
+
+## To wrestle
+
+- Wrestling shoes, carried in the bag and only worn on the mat
+- Headgear
+- Singlet, or whatever your team competes in
+- A legal hair cover, if your hair needs one under the rules (ask your coach)
+- A mouthguard, which you need if you wear braces
+
+## Between matches
+
+- A full water bottle, plus a second one
+- Simple food you already know sits well: fruit, a sandwich, crackers, granola bars
+- Warm-ups or a hoodie, because gyms get cold between rounds
+- Slides or sandals to wear off the mat
+- A towel
+
+## After
+
+- A full change of clean clothes, so sweaty gear goes straight into a separate bag
+- Shower as soon as you can after you wrestle; it''s one of the best ways to avoid skin infections
+
+## For the long day
+
+- A phone charger
+- Homework or something to read
+- Cash for admission and the concession stand
+
+Parents: most tournaments post brackets and live scoring on Trackwrestling, so you can follow mat assignments from the bleachers.'),
+('how-missouri-weight-management-works','How Missouri''s weight management program works','What the minimum weight is, who sets it, and why it exists.','QueenPin staff','making-weight','2026-12-04T13:30:00Z','draft','<!-- DRAFT: needs review by a certified athletic trainer or registered dietitian before publishing. Check every detail against the current MSHSAA manual. -->
+
+Every Missouri high school wrestler takes part in the MSHSAA Wrestling Weight Management Program. It sets the lowest weight class each wrestler may compete at, and it limits how fast weight can come down during the season.
+
+## Your minimum weight
+
+Before the season, a certified assessor measures your weight and body composition. Coaches are not allowed to be assessors. For girls, the program uses 12% body fat as the lowest point allowed, and that sets your minimum weight class.
+
+## How fast weight can change
+
+The program caps loss at an average of 1.5% of body weight a week. Trackwrestling''s Optimal Performance Calculator builds each wrestler''s plan, including the earliest date she may wrestle at her minimum weight.
+
+## Why it exists
+
+MSHSAA says the program is meant to move the focus from cutting weight to strength, conditioning and skill. A minimum weight is the lowest class you''re allowed to wrestle, not a target.
+
+Read the full rules in the [MSHSAA Weight Management Program manual](https://www.mshsaa.org/resources/activities/wrestling/weight%20management%20program%20manual.pdf).')
 on conflict (slug) do nothing;

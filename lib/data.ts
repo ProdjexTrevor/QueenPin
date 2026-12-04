@@ -6,11 +6,12 @@ export { dbConnected };
 export type School = { id?: string; slug: string; name: string; city: string | null; class: number | null; class_season: string | null; district: string | null; website: string | null };
 export type Ref = { slug: string; name: string } | null;
 export type Wrestler = { slug: string; name: string; grad_year: number | null; school: Ref };
-export type Event = { id?: string; slug: string; name: string; season: string; level: string; class: number | null; start_date: string | null; end_date: string | null; location: string | null; source_name: string | null; source_url: string | null; status: string };
+export type Event = { id?: string; slug: string; name: string; season: string; level: string; class: number | null; start_date: string | null; end_date: string | null; location: string | null; source_name: string | null; source_url: string | null; status: string; host?: string | null; bracket_url?: string | null };
 export type Result = { weight: number; place: number | null; record: string | null; opponent_name: string | null; opponent_school: string | null; opponent_record: string | null; result_type: string | null; score: string | null; wrestler: Ref; school: Ref; event?: Pick<Event, "slug" | "name" | "season" | "class"> | null };
 export type TeamScore = { place: number | null; points: number | null; school: Ref; event?: Pick<Event, "slug" | "name" | "season" | "class"> | null };
 export type Ranking = { season: string; published_on: string; class: number | null; weight: number; rank: number; record: string | null; note: string | null; source_name: string | null; source_url: string | null; wrestler: Ref; school: Ref };
-export type Article = { slug: string; title: string; dek: string | null; body: string; cover_url: string | null; author: string | null; published_at: string; status: string };
+export type Article = { slug: string; title: string; dek: string | null; body: string; cover_url: string | null; author: string | null; category: string | null; published_at: string; status: string };
+export type ResourceLink = { title: string; url: string; source: string | null; blurb: string | null };
 export type FeedItem = { link: string; title: string; excerpt: string | null; image_url: string | null; published_at: string | null; source: { name: string; site_url: string | null } | null };
 export type Product = { id?: string; name: string; brand: string | null; category: string | null; retailer: string | null; url: string; image_url: string | null; price_text: string | null; blurb: string | null; featured: boolean; sort: number };
 
@@ -46,7 +47,7 @@ const TEAM_SQL = `select t.place, t.points::float as points, ${REF("s")} as scho
 const RANK_SQL = `select k.season, to_char(k.published_on, 'YYYY-MM-DD') as published_on, k.class, k.weight, k.rank, k.record, k.note, k.source_name, k.source_url,
   ${REF("w")} as wrestler, ${REF("s")} as school
   from rankings k left join wrestlers w on w.id = k.wrestler_id left join schools s on s.id = k.school_id`;
-const EVENT_COLS = `id, slug, name, season, level, class, to_char(start_date,'YYYY-MM-DD') as start_date, to_char(end_date,'YYYY-MM-DD') as end_date, location, source_name, source_url, status`;
+const EVENT_COLS = `id, slug, name, season, level, class, to_char(start_date,'YYYY-MM-DD') as start_date, to_char(end_date,'YYYY-MM-DD') as end_date, location, source_name, source_url, status, host, bracket_url`;
 
 async function q<T>(run: () => Promise<T>, fallback: () => T): Promise<T> {
   if (!dbConnected) return fallback();
@@ -60,10 +61,31 @@ async function q<T>(run: () => Promise<T>, fallback: () => T): Promise<T> {
 const iso = (rows: any[]) => rows.map((r) => ({ ...r, published_at: r.published_at ? new Date(r.published_at).toISOString() : null }));
 
 // ---------- articles & news ----------
+const seedPublished = () => S.articles.filter((a: any) => a.status === "published").sort((a: any, b: any) => b.published_at.localeCompare(a.published_at));
+
+// News stories: articles without a Resources category.
 export const getArticles = (limit = 50) =>
   q<Article[]>(
-    async () => iso(await query(`select * from articles where status = 'published' order by published_at desc limit $1`, [limit])),
-    () => [...S.articles].sort((a: any, b: any) => b.published_at.localeCompare(a.published_at)).slice(0, limit)
+    async () => iso(await query(`select * from articles where status = 'published' and category is null order by published_at desc limit $1`, [limit])),
+    () => seedPublished().filter((a: any) => !a.category).slice(0, limit)
+  );
+
+export const getResourceArticles = (category?: string, limit = 50) =>
+  q<Article[]>(
+    async () => iso(await query(`select * from articles where status = 'published' and category is not null ${category ? "and category = $2" : ""} order by published_at desc limit $1`, category ? [limit, category] : [limit])),
+    () => seedPublished().filter((a: any) => a.category && (!category || a.category === category)).slice(0, limit)
+  );
+
+export const getResourceLinkCounts = () =>
+  q<Record<string, number>>(
+    async () => Object.fromEntries((await query(`select category, count(*)::int as n from resource_links group by category`)).map((r: any) => [r.category, r.n])),
+    () => (S.resource_links ?? []).reduce((m: any, l: any) => ((m[l.category] = (m[l.category] ?? 0) + 1), m), {})
+  );
+
+export const getResourceLinks = (category: string) =>
+  q<ResourceLink[]>(
+    () => query(`select title, url, source, blurb from resource_links where category = $1 order by sort, title`, [category]),
+    () => (S.resource_links ?? []).filter((l: any) => l.category === category).sort((a: any, b: any) => a.sort - b.sort)
   );
 
 export const getArticle = (slug: string) =>
@@ -72,18 +94,29 @@ export const getArticle = (slug: string) =>
     () => S.articles.find((a: any) => a.slug === slug) ?? null
   );
 
-export const getFeedItems = (limit = 40) =>
+// Headlines for one or more News tabs or Resources categories (all when none given).
+export const getFeedItems = (limit = 40, tabs?: string[]) =>
   q<FeedItem[]>(
     async () => iso(await query(`select i.link, i.title, i.excerpt, i.image_url, i.published_at, json_build_object('name', f.name, 'site_url', f.site_url) as source
-      from feed_items i left join feed_sources f on f.id = i.source_id where not i.hidden
-      order by i.pinned desc, i.published_at desc nulls last limit $1`, [limit])),
+      from feed_items i left join feed_sources f on f.id = i.source_id where not i.hidden ${tabs?.length ? "and f.tab = any($2)" : ""}
+      order by i.pinned desc, i.published_at desc nulls last limit $1`, tabs?.length ? [limit, tabs] : [limit])),
     () => []
   );
 
 export const getFeedSources = () =>
-  q<{ name: string; site_url: string | null }[]>(
-    () => query(`select name, site_url from feed_sources where active order by name`),
+  q<{ name: string; site_url: string | null; tab: string }[]>(
+    () => query(`select name, site_url, tab from feed_sources where active order by name`),
     () => S.feed_sources.filter((f: any) => f.active)
+  );
+
+// Tournaments that haven't finished yet, soonest first.
+export const getUpcomingEvents = (limit = 50) =>
+  q<Event[]>(
+    () => query(`select ${EVENT_COLS} from events where coalesce(end_date, start_date) >= (now() at time zone 'America/Chicago')::date order by start_date, name limit $1`, [limit]),
+    () => {
+      const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
+      return S.events.filter((e: any) => (e.end_date ?? e.start_date ?? "") >= today).sort((a: any, b: any) => a.start_date.localeCompare(b.start_date)).slice(0, limit);
+    }
   );
 
 // ---------- events & results ----------

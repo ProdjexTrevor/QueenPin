@@ -5,11 +5,12 @@ import { SITE } from "@/lib/site";
 
 const LINKS = [
   ["/news", "News"],
+  ["/tournaments", "Tournaments"],
   ...(SITE.features.rankings ? [["/rankings", "Rankings"]] : []),
   ["/champions", "Champions"],
   ["/results", "Results"],
   ["/high-school", "High school"],
-  ["/guide", "Guide"],
+  ["/resources", "Resources"],
   ["/shop", "Shop"],
 ];
 

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { dbConnected, query } from "@/lib/db";
 import { isEditor, editingEnabled } from "@/lib/auth";
 import { SITE } from "@/lib/site";
+import { CATEGORIES, NEWS_TABS } from "@/lib/resources";
 import * as A from "./actions";
 
 export const dynamic = "force-dynamic";
@@ -10,7 +11,9 @@ export const metadata = { title: "Editor", robots: { index: false } };
 const TABS = [
   ["articles", "Stories"],
   ...(SITE.features.rankings ? ([["rankings", "Rankings"]] as const) : []),
+  ["tournaments", "Tournaments"],
   ["results", "Results"],
+  ["resources", "Resource links"],
   ["feeds", "News sources"],
   ["products", "Shop"],
   ["schools", "Schools"],
@@ -58,6 +61,8 @@ export default async function Admin({ searchParams }: { searchParams: Promise<Re
           {tab === "articles" && <Articles edit={edit} />}
           {tab === "rankings" && SITE.features.rankings && <Rankings />}
           {tab === "results" && <Results />}
+          {tab === "tournaments" && <Tournaments />}
+          {tab === "resources" && <ResourceLinks />}
           {tab === "feeds" && <Feeds />}
           {tab === "products" && <Products edit={edit} />}
           {tab === "schools" && <Schools edit={edit} />}
@@ -68,7 +73,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<Re
 }
 
 async function Articles({ edit }: { edit?: string }) {
-  const list = await query(`select id, slug, title, status, published_at from articles order by published_at desc`);
+  const list = await query(`select id, slug, title, status, category, published_at from articles order by published_at desc`);
   const cur = edit ? (await query(`select * from articles where id = $1`, [edit]))[0] : null;
   return (
     <>
@@ -78,6 +83,7 @@ async function Articles({ edit }: { edit?: string }) {
         <label>Headline<input name="title" defaultValue={cur?.title} required /></label>
         <label>Summary <span className="hint">One sentence shown in lists.</span><input name="dek" defaultValue={cur?.dek ?? ""} /></label>
         <label>Story <span className="hint">Markdown: ## for subheads, **bold**, [link text](https://…), - for lists.</span><textarea name="body" rows={14} defaultValue={cur?.body ?? ""} required /></label>
+        <label>Section<select name="category" defaultValue={cur?.category ?? ""}><option value="">News</option>{CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>Resources: {c.name}</option>)}</select></label>
         <div className="row">
           <label>Byline<input name="author" defaultValue={cur?.author ?? ""} /></label>
           <label>Cover image link<input name="cover_url" type="url" defaultValue={cur?.cover_url ?? ""} /></label>
@@ -92,7 +98,7 @@ async function Articles({ edit }: { edit?: string }) {
       <ul className="rowlist">
         {(list ?? []).map((a: any) => (
           <li key={a.id}>
-            <span><strong>{a.title}</strong> <span className="meta">{a.status === "draft" ? "Draft" : "Published"}</span></span>
+            <span><strong>{a.title}</strong> <span className="meta">{a.status === "draft" ? "Draft" : "Published"}, {CATEGORIES.find((c) => c.slug === a.category)?.name ?? "News"}</span></span>
             <span>
               <Link href={`/admin?tab=articles&edit=${a.id}`}>Edit</Link>{" "}
               <form action={A.deleteArticle} className="inline"><input type="hidden" name="id" value={a.id} /><button className="btn danger small">Delete</button></form>
@@ -165,7 +171,7 @@ async function Feeds() {
         {(sources ?? []).map((s: any) => (
           <li key={s.id}>
             <span>
-              <strong>{s.name}</strong> <span className="meta">{s.keywords?.length ? `keywords: ${s.keywords.join(", ")}` : "all stories"}</span>
+              <strong>{s.name}</strong> <span className="meta">{[...NEWS_TABS, ...CATEGORIES].find((t) => t.slug === s.tab)?.name}, {s.keywords?.length ? `keywords: ${s.keywords.join(", ")}` : "all stories"}</span>
               <br /><span className="meta">{s.last_fetched_at ? `Last checked ${new Date(s.last_fetched_at).toLocaleString("en-US", { timeZone: "America/Chicago" })}` : "Not checked yet"}{s.last_error && `. Last error: ${s.last_error}`}</span>
             </span>
             <form action={A.toggleFeed}><input type="hidden" name="id" value={s.id} /><input type="hidden" name="active" value={String(!s.active)} /><button className="btn ghost small">{s.active ? "Pause" : "Resume"}</button></form>
@@ -181,6 +187,7 @@ async function Feeds() {
         <div className="row">
           <label>Website<input name="site_url" type="url" /></label>
           <label>Keywords <span className="hint">Comma-separated</span><input name="keywords" placeholder="girls, women" /></label>
+          <label>Show in<select name="tab" defaultValue="girls">{NEWS_TABS.map((t) => <option key={t.slug} value={t.slug}>News: {t.name}</option>)}{CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>Resources: {c.name}</option>)}</select></label>
         </div>
         <button className="btn">Add source</button>
       </form>
@@ -272,6 +279,94 @@ async function Schools({ edit }: { edit?: string }) {
       <ul className="schools">
         {(list ?? []).map((s: any) => <li key={s.id}><Link href={`/admin?tab=schools&edit=${s.id}`}>{s.name}</Link><span className="cls">{s.class ? `Class ${s.class}` : ""}</span></li>)}
       </ul>
+    </>
+  );
+}
+
+async function Tournaments() {
+  const list = await query(`select id, slug, name, status, host, bracket_url, to_char(start_date, 'YYYY-MM-DD') as start_date, to_char(end_date, 'YYYY-MM-DD') as end_date from events where level <> 'state' and coalesce(end_date, start_date) >= current_date - 14 order by start_date`);
+  return (
+    <>
+      <h2>Add a tournament</h2>
+      <p className="meta">Paste the event&apos;s Trackwrestling or FloArena link so visitors can open live brackets. Mark it live on the day to highlight it on the home page, then add results under Results when it&apos;s over.</p>
+      <form action={A.saveTournament} className="stack">
+        <label>Tournament name<input name="name" required placeholder="Lady Bulldog Invitational" /></label>
+        <div className="row">
+          <label>Start date<input type="date" name="start_date" required /></label>
+          <label>End date<input type="date" name="end_date" /></label>
+          <label>Class<select name="class" defaultValue=""><option value="">Open</option><option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option></select></label>
+        </div>
+        <div className="row">
+          <label>Host school<input name="host" /></label>
+          <label>Location<input name="location" placeholder="Kearney High School, Kearney" /></label>
+        </div>
+        <label>Brackets link (Trackwrestling or FloArena)<input name="bracket_url" type="url" /></label>
+        <button className="btn">Add tournament</button>
+      </form>
+      <details style={{ marginBottom: 24 }}>
+        <summary><strong>Add several at once</strong></summary>
+        <form action={A.importTournaments} className="stack" style={{ marginTop: 12 }}>
+          <label>Tournaments CSV<textarea className="code" name="csv" required defaultValue={"name,start_date,end_date,host,location,bracket_url,class\n"} /></label>
+          <button className="btn">Add tournaments</button>
+        </form>
+      </details>
+      <h2>On the calendar</h2>
+      <ul className="rowlist">
+        {list.map((e: any) => (
+          <li key={e.id}>
+            <span><strong>{e.name}</strong> <span className="meta">{e.start_date}{e.end_date && e.end_date !== e.start_date ? ` to ${e.end_date}` : ""}, {e.status}{e.bracket_url ? "" : ", no brackets link"}</span></span>
+            <span style={{ display: "flex", gap: 6 }}>
+              {e.status !== "live" && <form action={A.setTournamentStatus}><input type="hidden" name="id" value={e.id} /><input type="hidden" name="status" value="live" /><button className="btn small">Mark live</button></form>}
+              {e.status !== "final" && <form action={A.setTournamentStatus}><input type="hidden" name="id" value={e.id} /><input type="hidden" name="status" value="final" /><button className="btn ghost small">Mark finished</button></form>}
+              <form action={A.setTournamentStatus}><input type="hidden" name="id" value={e.id} /><input type="hidden" name="status" value="delete" /><button className="btn danger small">Remove</button></form>
+            </span>
+          </li>
+        ))}
+        {list.length === 0 && <li className="meta">No tournaments yet.</li>}
+      </ul>
+    </>
+  );
+}
+
+async function ResourceLinks() {
+  const list = await query(`select id, category, title, url, source, to_char(checked_on, 'YYYY-MM-DD') as checked_on from resource_links order by category, sort, title`);
+  return (
+    <>
+      <h2>Trusted links</h2>
+      <p className="meta">These appear in the sidebar of each Resources category. Check them once a season; mark a category checked after you click through its links.</p>
+      <form action={A.addResourceLink} className="stack">
+        <div className="row">
+          <label>Category<select name="category" required>{CATEGORIES.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}</select></label>
+          <label>Title<input name="title" required /></label>
+          <label>Order<input name="sort" type="number" defaultValue={100} /></label>
+        </div>
+        <div className="row">
+          <label>Link<input name="url" type="url" required /></label>
+          <label>Source<input name="source" placeholder="MSHSAA, NFHS, NCAA" /></label>
+        </div>
+        <label>Why it&apos;s useful<input name="blurb" /></label>
+        <button className="btn">Add link</button>
+      </form>
+      {CATEGORIES.map((c) => {
+        const links = list.filter((l: any) => l.category === c.slug);
+        return (
+          <section key={c.slug} style={{ marginBottom: 20 }}>
+            <div className="head-row" style={{ marginBottom: 4 }}>
+              <h3 style={{ margin: 0 }}>{c.name}</h3>
+              {links.length > 0 && <form action={A.markLinksChecked}><input type="hidden" name="category" value={c.slug} /><button className="btn ghost small">Mark all checked today</button></form>}
+            </div>
+            <ul className="rowlist">
+              {links.map((l: any) => (
+                <li key={l.id}>
+                  <span><a href={l.url}>{l.title}</a> <span className="meta">{l.source}{l.checked_on && `, checked ${l.checked_on}`}</span></span>
+                  <form action={A.deleteResourceLink}><input type="hidden" name="id" value={l.id} /><button className="btn danger small">Remove</button></form>
+                </li>
+              ))}
+              {links.length === 0 && <li className="meta">No links yet.</li>}
+            </ul>
+          </section>
+        );
+      })}
     </>
   );
 }

@@ -43,10 +43,10 @@ export async function saveArticle(form: FormData) {
   if (!title || !body) done("articles", "A story needs a headline and a body.", false);
   const id = str(form, "id");
   const status = form.get("publish") ? "published" : "draft";
-  const vals = [str(form, "slug") ?? slugify(title!), title, str(form, "dek"), body, str(form, "author"), str(form, "cover_url"), status];
+  const vals = [str(form, "slug") ?? slugify(title!), title, str(form, "dek"), body, str(form, "author"), str(form, "cover_url"), status, str(form, "category")];
   try {
-    if (id) await query(`update articles set slug=$1, title=$2, dek=$3, body=$4, author=$5, cover_url=$6, status=$7, updated_at=now(), published_at = case when status='draft' and $7='published' then now() else published_at end where id=$8`, [...vals, id]);
-    else await query(`insert into articles (slug, title, dek, body, author, cover_url, status) values ($1,$2,$3,$4,$5,$6,$7)`, vals);
+    if (id) await query(`update articles set slug=$1, title=$2, dek=$3, body=$4, author=$5, cover_url=$6, status=$7, category=$8, updated_at=now(), published_at = case when status='draft' and $7='published' then now() else published_at end where id=$9`, [...vals, id]);
+    else await query(`insert into articles (slug, title, dek, body, author, cover_url, status, category) values ($1,$2,$3,$4,$5,$6,$7,$8)`, vals);
   } catch (e: any) {
     done("articles", e.code === "23505" ? "Another story already uses that web address." : e.message, false);
   }
@@ -88,7 +88,7 @@ export async function addFeed(form: FormData) {
   if (!name || !url) done("feeds", "A source needs a name and a feed address.", false);
   const keywords = (str(form, "keywords") ?? "").split(",").map((k) => k.trim()).filter(Boolean);
   try {
-    await query(`insert into feed_sources (name, url, site_url, keywords) values ($1,$2,$3,$4)`, [name, url, str(form, "site_url"), keywords]);
+    await query(`insert into feed_sources (name, url, site_url, keywords, tab) values ($1,$2,$3,$4,$5)`, [name, url, str(form, "site_url"), keywords, str(form, "tab") ?? "girls"]);
   } catch (e: any) {
     done("feeds", e.code === "23505" ? "That feed is already on the list." : e.message, false);
   }
@@ -114,6 +114,84 @@ export async function ingestNow() {
   refresh();
   const summary = r.sources.map((s: any) => `${s.name}: ${s.added} new${s.error ? ` (error: ${s.error})` : ""}`).join("; ");
   done("feeds", r.ok ? `Checked ${r.sources.length} sources. ${summary}` : r.message, r.ok);
+}
+
+export async function setFeedTab(form: FormData) {
+  await guard();
+  await query(`update feed_sources set tab = $2 where id = $1`, [str(form, "id"), str(form, "tab") ?? "girls"]);
+  refresh();
+  done("feeds", "Source moved.");
+}
+
+// ---------- resource links ----------
+export async function addResourceLink(form: FormData) {
+  await guard();
+  const title = str(form, "title"), url = str(form, "url"), category = str(form, "category");
+  if (!title || !url || !category) done("resources", "A link needs a category, a title and an address.", false);
+  await query(`insert into resource_links (category, title, url, source, blurb, sort) values ($1,$2,$3,$4,$5,$6)`, [category, title, url, str(form, "source"), str(form, "blurb"), Number(str(form, "sort") ?? 100)]);
+  refresh();
+  done("resources", "Link added.");
+}
+
+export async function deleteResourceLink(form: FormData) {
+  await guard();
+  await query(`delete from resource_links where id = $1`, [str(form, "id")]);
+  refresh();
+  done("resources", "Link removed.");
+}
+
+export async function markLinksChecked(form: FormData) {
+  await guard();
+  await query(`update resource_links set checked_on = current_date where category = $1`, [str(form, "category")]);
+  done("resources", "Marked as checked today.");
+}
+
+// ---------- tournaments ----------
+async function addTournament(r: Record<string, string | null>) {
+  if (!r.name || !r.start_date) throw new Error("Each tournament needs a name and a start date.");
+  const season = (() => { const d = new Date(r.start_date + "T12:00:00"); const y = d.getMonth() >= 6 ? d.getFullYear() : d.getFullYear() - 1; return `${y}-${String(y + 1).slice(2)}`; })();
+  await query(
+    `insert into events (slug, name, season, level, class, start_date, end_date, host, location, bracket_url, source_name, source_url, status)
+     values ($1,$2,$3,'tournament',$4,$5,$6,$7,$8,$9,$10,$9,'upcoming')
+     on conflict (slug) do update set start_date = excluded.start_date, end_date = excluded.end_date, host = excluded.host, location = excluded.location, bracket_url = excluded.bracket_url, class = excluded.class`,
+    [slugify(r.name), r.name, season, r.class ? Number(r.class) : null, r.start_date, r.end_date || r.start_date, r.host || null, r.location || null, r.bracket_url || null, r.bracket_url ? (r.bracket_url.includes("flowrestling") ? "FloArena" : "Trackwrestling") : null]
+  );
+}
+
+export async function saveTournament(form: FormData) {
+  await guard();
+  try {
+    await addTournament({ name: str(form, "name"), start_date: str(form, "start_date"), end_date: str(form, "end_date"), host: str(form, "host"), location: str(form, "location"), bracket_url: str(form, "bracket_url"), class: str(form, "class") });
+  } catch (e: any) {
+    unstable_rethrow(e);
+    done("tournaments", e.message, false);
+  }
+  refresh();
+  done("tournaments", "Tournament added to the calendar.");
+}
+
+// name,start_date,end_date,host,location,bracket_url,class
+export async function importTournaments(form: FormData) {
+  await guard();
+  const rows = parseCsv(String(form.get("csv") ?? ""));
+  let n = 0;
+  try {
+    for (const r of rows) { if (!r.name) continue; await addTournament(r); n++; }
+  } catch (e: any) {
+    unstable_rethrow(e);
+    done("tournaments", `Stopped after ${n} tournaments: ${e.message}`, false);
+  }
+  refresh();
+  done("tournaments", `Added or updated ${n} tournaments.`);
+}
+
+export async function setTournamentStatus(form: FormData) {
+  await guard();
+  const status = str(form, "status");
+  if (status === "delete") await query(`delete from events where id = $1 and level <> 'state' and not exists (select 1 from results where event_id = $1)`, [str(form, "id")]);
+  else await query(`update events set status = $2 where id = $1`, [str(form, "id"), status]);
+  refresh();
+  done("tournaments", status === "live" ? "Marked live. It's highlighted on the home page." : status === "delete" ? "Tournament removed." : "Tournament updated.");
 }
 
 // ---------- schools ----------

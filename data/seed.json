@@ -3725,27 +3725,23 @@
       "url": "https://www.missouriwrestling.com/category/womens/feed/",
       "site_url": "https://www.missouriwrestling.com/category/womens/",
       "keywords": [],
+      "tab": "girls",
       "active": true
     },
     {
       "name": "MissouriWrestling.com",
       "url": "https://www.missouriwrestling.com/feed/",
       "site_url": "https://www.missouriwrestling.com/",
-      "keywords": [
-        "girls",
-        "women"
-      ],
+      "keywords": [],
+      "tab": "missouri",
       "active": true
     },
     {
       "name": "USA Wrestling",
       "url": "https://www.themat.com/rss.xml",
       "site_url": "https://www.themat.com/",
-      "keywords": [
-        "girls",
-        "women",
-        "female"
-      ],
+      "keywords": [],
+      "tab": "wrestling",
       "active": true
     }
   ],
@@ -3806,6 +3802,7 @@
       "title": "Kearney makes it four straight; Nixa repeats in Class 2",
       "dek": "The 2026 state finals at Mizzou Arena, by the numbers.",
       "author": "QueenPin staff",
+      "category": null,
       "published_at": "2026-03-02T12:00:00Z",
       "status": "published",
       "cover_url": null,
@@ -3816,10 +3813,91 @@
       "title": "Girls state gets its own weekend at Hearnes Center in 2027",
       "dek": "Starting this season, the girls tournament runs a week before the boys.",
       "author": "QueenPin staff",
+      "category": null,
       "published_at": "2026-12-04T12:00:00Z",
       "status": "published",
       "cover_url": null,
       "body": "For the first time since MSHSAA sanctioned girls wrestling in 2018-19, the girls state championships will be held separately from the boys.\n\nThe 2027 girls tournament is set for **February 18–20 at the Hearnes Center** in Columbia. The boys wrestle the following weekend, February 25–27, at Mizzou Arena. The MSHSAA Board of Directors approved the change at its June 2025 meeting.\n\nThe tournament also grows this season. Girls wrestling ran in two classes from 2023 through 2025-26; for 2026-27, MSHSAA has split the 240 sponsoring teams into three classes by enrollment, with four districts in each. See every school's class and district on the [high school page](/high-school).\n\nFuture girls dates already on the calendar:\n\n- 2028: February 17–19, Hearnes Center\n- 2029: February 15–17, Hearnes Center\n\nEvent details will be posted on MSHSAA's [Wrestling Information Central](https://www.mshsaa.org/Content/Wrestling/InformationCentral.aspx) page as the date gets closer."
+    },
+    {
+      "slug": "tournament-day-bag-checklist",
+      "title": "What to pack for a tournament",
+      "dek": "A checklist for the bag, so nothing gets left on the kitchen counter at 5 a.m.",
+      "author": "QueenPin staff",
+      "category": "equipment",
+      "published_at": "2026-12-04T13:00:00Z",
+      "status": "published",
+      "cover_url": null,
+      "body": "Tournament days start early and run long. Pack the night before, and keep this list taped inside the bag.\n\n## To wrestle\n\n- Wrestling shoes, carried in the bag and only worn on the mat\n- Headgear\n- Singlet, or whatever your team competes in\n- A legal hair cover, if your hair needs one under the rules (ask your coach)\n- A mouthguard, which you need if you wear braces\n\n## Between matches\n\n- A full water bottle, plus a second one\n- Simple food you already know sits well: fruit, a sandwich, crackers, granola bars\n- Warm-ups or a hoodie, because gyms get cold between rounds\n- Slides or sandals to wear off the mat\n- A towel\n\n## After\n\n- A full change of clean clothes, so sweaty gear goes straight into a separate bag\n- Shower as soon as you can after you wrestle; it's one of the best ways to avoid skin infections\n\n## For the long day\n\n- A phone charger\n- Homework or something to read\n- Cash for admission and the concession stand\n\nParents: most tournaments post brackets and live scoring on Trackwrestling, so you can follow mat assignments from the bleachers."
+    },
+    {
+      "slug": "how-missouri-weight-management-works",
+      "title": "How Missouri's weight management program works",
+      "dek": "What the minimum weight is, who sets it, and why it exists.",
+      "author": "QueenPin staff",
+      "category": "making-weight",
+      "published_at": "2026-12-04T13:30:00Z",
+      "status": "draft",
+      "cover_url": null,
+      "body": "<!-- DRAFT: needs review by a certified athletic trainer or registered dietitian before publishing. Check every detail against the current MSHSAA manual. -->\n\nEvery Missouri high school wrestler takes part in the MSHSAA Wrestling Weight Management Program. It sets the lowest weight class each wrestler may compete at, and it limits how fast weight can come down during the season.\n\n## Your minimum weight\n\nBefore the season, a certified assessor measures your weight and body composition. Coaches are not allowed to be assessors. For girls, the program uses 12% body fat as the lowest point allowed, and that sets your minimum weight class.\n\n## How fast weight can change\n\nThe program caps loss at an average of 1.5% of body weight a week. Trackwrestling's Optimal Performance Calculator builds each wrestler's plan, including the earliest date she may wrestle at her minimum weight.\n\n## Why it exists\n\nMSHSAA says the program is meant to move the focus from cutting weight to strength, conditioning and skill. A minimum weight is the lowest class you're allowed to wrestle, not a target.\n\nRead the full rules in the [MSHSAA Weight Management Program manual](https://www.mshsaa.org/resources/activities/wrestling/weight%20management%20program%20manual.pdf)."
+    }
+  ],
+  "resource_links": [
+    {
+      "category": "making-weight",
+      "title": "MSHSAA Wrestling Weight Management Program manual",
+      "url": "https://www.mshsaa.org/resources/activities/wrestling/weight%20management%20program%20manual.pdf",
+      "source": "MSHSAA",
+      "blurb": "Missouri's rules: how minimum weight is set and how fast weight can come down.",
+      "sort": 1
+    },
+    {
+      "category": "making-weight",
+      "title": "Girls Wrestling Weigh-in Guide",
+      "url": "https://www.mshsaa.org/resources/Activities/Wrestling/MSHSAA%20Girls%20Wrestling%20Weigh-in%20Guide.pdf",
+      "source": "MSHSAA",
+      "blurb": "How weigh-ins and skin checks work for girls in Missouri.",
+      "sort": 2
+    },
+    {
+      "category": "making-weight",
+      "title": "Rules in place to guard against weight cutting",
+      "url": "https://nfhs.org/stories/rules-in-place-to-guard-against-weight-cutting-in-wrestling",
+      "source": "NFHS",
+      "blurb": "The national high school rule and who should monitor weight.",
+      "sort": 3
+    },
+    {
+      "category": "making-weight",
+      "title": "Cutting weight: a major problem in wrestling",
+      "url": "https://www.healthychildren.org/English/healthy-living/sports/Pages/Cutting-Weight-A-Major-Problem-in-Wrestling.aspx",
+      "source": "American Academy of Pediatrics",
+      "blurb": "A doctor's explanation of why dehydrating to make weight is dangerous.",
+      "sort": 4
+    },
+    {
+      "category": "nutrition",
+      "title": "Taking It to the Mat: the wrestler's guide to optimal performance",
+      "url": "https://www.iahsaa.org/wp-content/uploads/2019/09/TakingItToTheMatWrestlingNutrition.pdf",
+      "source": "UMass Center for Nutrition in Sport, adapted for high school",
+      "blurb": "A full guide to fueling, hydration and healthy weight for wrestlers.",
+      "sort": 1
+    },
+    {
+      "category": "college",
+      "title": "NCAA women's wrestling",
+      "url": "https://www.ncaa.org/sports/womens-wrestling",
+      "source": "NCAA",
+      "blurb": "Championship information, manuals and rules for the newest NCAA sport.",
+      "sort": 1
+    },
+    {
+      "category": "college",
+      "title": "Top 25 women's college wrestlers to watch",
+      "url": "https://www.ncaa.com/news/wrestling-women/article/2026-10-29/top-25-womens-wrestlers-watch-season",
+      "source": "NCAA.com",
+      "blurb": "Who leads women's college wrestling in 2026-27.",
+      "sort": 2
     }
   ]
 }

@@ -3,13 +3,14 @@ import MatDial from "@/components/MatDial";
 import ChampWall from "@/components/ChampWall";
 import TitleTimeline from "@/components/TitleTimeline";
 import NewsList, { mergeNews } from "@/components/NewsList";
-import { getArticles, getFeedItems, getChampions, getTeamChampions, getProducts, WEIGHTS } from "@/lib/data";
+import { getArticles, getFeedItems, getChampions, getTeamChampions, getProducts, getResourceArticles, getUpcomingEvents, WEIGHTS } from "@/lib/data";
+import { CATEGORIES } from "@/lib/resources";
 import { SITE, fmtRange } from "@/lib/site";
 
 export const revalidate = 600;
 
 export default async function Home() {
-  const [articles, feed, champs, teams, products] = await Promise.all([getArticles(6), getFeedItems(10), getChampions("2025-26"), getTeamChampions(), getProducts()]);
+  const [articles, feed, champs, teams, products, resources, upcoming] = await Promise.all([getArticles(6), getFeedItems(10, ["girls", "missouri"]), getChampions("2025-26"), getTeamChampions(), getProducts(), getResourceArticles(undefined, 3), getUpcomingEvents(4)]);
   const days = Math.ceil((new Date(SITE.nextState.start + "T09:00:00-06:00").getTime() - Date.now()) / 86400000);
   const latestTeams = teams.filter((t) => t.event?.season === "2025-26").sort((a, b) => (a.event?.class ?? 0) - (b.event?.class ?? 0));
   const news = mergeNews(articles, feed).slice(0, 7);
@@ -51,6 +52,20 @@ export default async function Home() {
                 </div>
               ))}
             </div>
+            {upcoming.filter((e) => e.level !== "state").length > 0 && (
+              <>
+                <h3>Coming up</h3>
+                <ul className="rowlist" style={{ marginBottom: 24 }}>
+                  {upcoming.filter((e) => e.level !== "state").slice(0, 3).map((e) => (
+                    <li key={e.slug}>
+                      <span>{e.status === "live" && <span className="live">Live</span>}{e.name}<br /><span className="meta">{fmtRange(e.start_date, e.end_date)}</span></span>
+                      {e.bracket_url && <a href={e.bracket_url} target="_blank" rel="noopener">Brackets</a>}
+                    </li>
+                  ))}
+                </ul>
+                <p style={{ marginTop: -12, marginBottom: 24 }}><Link href="/tournaments">All tournaments</Link></p>
+              </>
+            )}
             <h3>Shop the gear</h3>
             <ul className="rowlist">
               {products.filter((p) => p.featured).slice(0, 3).map((p) => (
@@ -62,6 +77,27 @@ export default async function Home() {
             </ul>
             <p style={{ marginTop: 12 }}><Link href="/shop">See all gear picks</Link></p>
           </aside>
+        </div>
+      </section>
+
+      <section className="band">
+        <div className="wrap">
+          <div className="head-row">
+            <h2>Resources</h2>
+            <Link href="/resources">All resources</Link>
+          </div>
+          <ul className="chips">{CATEGORIES.map((c) => <li key={c.slug}><Link href={`/resources/${c.slug}`}>{c.name}</Link></li>)}</ul>
+          {resources.length > 0 && (
+            <div className="grid-3">
+              {resources.map((a) => (
+                <article className="next-card" key={a.slug} style={{ marginBottom: 0 }}>
+                  <span className="meta">{CATEGORIES.find((c) => c.slug === a.category)?.name}</span>
+                  <h3><Link href={`/news/${a.slug}`}>{a.title}</Link></h3>
+                  {a.dek && <p>{a.dek}</p>}
+                </article>
+              ))}
+            </div>
+          )}
         </div>
       </section>
 
