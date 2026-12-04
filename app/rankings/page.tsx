@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { getRankings, getChampions, WEIGHTS } from "@/lib/data";
-import { fmtDate } from "@/lib/site";
+import { notFound } from "next/navigation";
+import { fmtDate, SITE } from "@/lib/site";
 
 export const revalidate = 600;
 export const metadata = { title: "Rankings" };
 
 export default async function Rankings({ searchParams }: { searchParams: Promise<{ weight?: string; class?: string }> }) {
+  if (!SITE.features.rankings) notFound();
   const sp = await searchParams;
   const weight = WEIGHTS.includes(Number(sp.weight)) ? Number(sp.weight) : null;
   const cls = ["1", "2", "3"].includes(sp.class ?? "") ? Number(sp.class) : null;

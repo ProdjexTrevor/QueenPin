@@ -1,11 +1,11 @@
 import Link from "next/link";
 
 // The home page centerpiece: a wrestling mat seen from above.
-// Each weight class sits on the red circle and opens that weight's rankings.
+// Each weight class sits on the red circle and opens that weight's state champions.
 export default function MatDial({ weights }: { weights: number[] }) {
   const cx = 270, cy = 270, ring = 206;
   return (
-    <svg className="dial" viewBox="0 0 540 540" role="group" aria-label="Pick a weight class to see its rankings">
+    <svg className="dial" viewBox="0 0 540 540" role="group" aria-label="Pick a weight class to see its state champions">
       <circle cx={cx} cy={cy} r="262" fill="#3a1556" />
       <g className="dial-ring">
         <circle cx={cx} cy={cy} r={ring} fill="none" stroke="#c8102e" strokeWidth="52" />
@@ -19,7 +19,7 @@ export default function MatDial({ weights }: { weights: number[] }) {
           const a = (i / weights.length) * Math.PI * 2 - Math.PI / 2;
           const x = cx + ring * Math.cos(a), y = cy + ring * Math.sin(a);
           return (
-            <Link key={w} href={`/rankings?weight=${w}`} aria-label={`${w} pound rankings`} className="dial-wt">
+            <Link key={w} href={`/champions?weight=${w}`} aria-label={`${w} pound state champions`} className="dial-wt">
               <circle cx={x} cy={y} r="27" fill="transparent" />
               <text x={x} y={y + 9} textAnchor="middle">{w}</text>
             </Link>

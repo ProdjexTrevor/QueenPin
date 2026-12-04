@@ -20,7 +20,7 @@ export default async function Home() {
         <div className="wrap">
           <div>
             <h1>Missouri girls&apos; wrestling, all in one place</h1>
-            <p>News from around the state, rankings at every weight, state results back to 2019, and a page for every program.</p>
+            <p>News from around the state, state champions at every weight, results back to 2019, and a page for all 240 programs.</p>
             <div className="next-up">
               {days > 0 ? <div className="big-count">{days} days</div> : null}
               <strong>until the {SITE.nextState.name}</strong>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getWrestler } from "@/lib/data";
-import { fmtDate, howWon } from "@/lib/site";
+import { fmtDate, howWon, SITE } from "@/lib/site";
 
 export const revalidate = 600;
 
@@ -34,7 +34,7 @@ export default async function WrestlerPage({ params }: { params: Promise<{ slug:
       </div>
     </header>
     <div className="wrap page">
-      <div className="grid-2">
+      <div className={SITE.features.rankings ? "grid-2" : undefined}>
         <section>
           <h2>State results</h2>
           {results.length ? (
@@ -55,12 +55,14 @@ export default async function WrestlerPage({ params }: { params: Promise<{ slug:
             </ul>
           ) : <p className="meta">No state results yet.</p>}
         </section>
-        <aside>
-          <h2>Rankings</h2>
-          {rankings.length ? (
-            <ul className="rowlist">{rankings.map((r, i) => <li key={i}><span><strong>No. {r.rank}</strong> at {r.weight}</span><span className="meta">{fmtDate(r.published_on)}</span></li>)}</ul>
-          ) : <p className="meta">Not ranked yet this season.</p>}
-        </aside>
+        {SITE.features.rankings && (
+          <aside>
+            <h2>Rankings</h2>
+            {rankings.length ? (
+              <ul className="rowlist">{rankings.map((r, i) => <li key={i}><span><strong>No. {r.rank}</strong> at {r.weight}</span><span className="meta">{fmtDate(r.published_on)}</span></li>)}</ul>
+            ) : <p className="meta">Not ranked yet this season.</p>}
+          </aside>
+        )}
       </div>
     </div>
     </>

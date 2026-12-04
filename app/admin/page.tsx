@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { dbConnected, query } from "@/lib/db";
 import { isEditor, editingEnabled } from "@/lib/auth";
+import { SITE } from "@/lib/site";
 import * as A from "./actions";
 
 export const dynamic = "force-dynamic";
@@ -8,7 +9,7 @@ export const metadata = { title: "Editor", robots: { index: false } };
 
 const TABS = [
   ["articles", "Stories"],
-  ["rankings", "Rankings"],
+  ...(SITE.features.rankings ? ([["rankings", "Rankings"]] as const) : []),
   ["results", "Results"],
   ["feeds", "News sources"],
   ["products", "Shop"],
@@ -55,7 +56,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<Re
         <div>
           {flash}
           {tab === "articles" && <Articles edit={edit} />}
-          {tab === "rankings" && <Rankings />}
+          {tab === "rankings" && SITE.features.rankings && <Rankings />}
           {tab === "results" && <Results />}
           {tab === "feeds" && <Feeds />}
           {tab === "products" && <Products edit={edit} />}
@@ -242,7 +243,7 @@ async function Schools({ edit }: { edit?: string }) {
   return (
     <>
       <h2>Schools</h2>
-      <p className="meta">Schools are created automatically when results or rankings mention them. Pick a school to fill in its city or website.</p>
+      <p className="meta">Schools are created automatically when results mention them. Pick a school to fill in its city or website.</p>
       <details style={{ margin: "12px 0 20px" }}>
         <summary><strong>Update classes and districts for a new season</strong></summary>
         <form action={A.importAssignments} className="stack" style={{ marginTop: 12 }}>

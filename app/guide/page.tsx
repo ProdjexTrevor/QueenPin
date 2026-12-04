@@ -19,8 +19,8 @@ export default function Guide() {
         <div>
           <section id="weights">
             <h2>Weight classes</h2>
-            <p>Missouri uses the 14 girls&apos; weight classes set by the National Federation of State High School Associations, which took effect in the 2023-24 season. Tap a weight to see its rankings.</p>
-            <div className="weights">{WEIGHTS.map((w) => <Link key={w} href={`/rankings?weight=${w}`}>{w}</Link>)}</div>
+            <p>Missouri uses the 14 girls&apos; weight classes set by the National Federation of State High School Associations, which took effect in the 2023-24 season. Tap a weight to see its state champions.</p>
+            <div className="weights">{WEIGHTS.map((w) => <Link key={w} href={`/champions?weight=${w}`}>{w}</Link>)}</div>
             <p>Weights are in pounds. A wrestler competes at the class she weighs in for, and MSHSAA&apos;s weight management program sets the lowest weight each wrestler is allowed to reach during the season.</p>
           </section>
           <section id="season">

@@ -2,7 +2,9 @@
 export const SITE = {
   name: "QueenPin",
   tagline: "Missouri girls' wrestling",
-  description: "News, rankings, results and school pages for Missouri high school girls' wrestling.",
+  description: "News, results and school pages for Missouri high school girls' wrestling.",
+  // Turn sections on or off. Rankings stay in the database and editor code; this only hides them.
+  features: { rankings: false },
   nextState: { name: "girls' state championships", start: "2027-02-18", end: "2027-02-20", place: "Hearnes Center, Columbia", slug: "2027-mshsaa-girls-state" },
 };
 

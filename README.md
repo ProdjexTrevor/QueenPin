@@ -9,13 +9,14 @@ Next.js on Vercel, with a Neon Postgres database.
 |---|---|---|
 | Home | Weight-class dial, countdown to state, latest news, every state team title, 2026 champions | Everything below |
 | News | Original stories plus outside headlines | Stories written in the editor; headlines pulled from RSS feeds once a day |
-| Rankings | Ranked wrestlers by weight and class | CSV pasted into the editor (shows 2026 champions until the first release) |
+| Champions | Reigning state champions, filterable by weight (the home page mat links here) | MSHSAA |
+| Rankings (hidden) | Turned off with `SITE.features.rankings` in `lib/site.ts`. Set it to `true` to bring back the page, nav link and editor tab. | CSV pasted into the editor |
 | Results | State championships and tournaments with finals and team scores | MSHSAA history (preloaded 2019–2026) and CSV imports |
 | High school | Every program, its titles, finalists and wrestlers | Built automatically from results and rankings |
 | Wrestler pages | State results and ranking history | Same |
 | Guide | Weight classes, the season, getting started, college | Written content |
 | Shop | Gear picks with affiliate links | Entered in the editor |
-| /admin | Editor: stories, rankings, results, news sources, shop, schools | Password sign-in (`ADMIN_PASSWORD`) |
+| /admin | Editor: stories, results, news sources, shop, schools | Password sign-in (`ADMIN_PASSWORD`) |
 
 ## Data sources
 
